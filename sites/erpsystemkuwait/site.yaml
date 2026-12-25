@@ -1,0 +1,127 @@
+name: ERP System Kuwait
+domain: erpsystemkuwait.com
+whatsapp: "96599240074"
+product_url: https://octonics.com/products/octovyre/
+trademark_note: true
+theme:
+  primary: "#5B21B6"
+  primary2: "#3F0F8F"
+  accent: "#34D399"
+  ink: "#140F2B"
+  bg: "#FFFFFF"
+  soft: "#F5F3FF"
+  font_head: Outfit
+  font_body: Inter
+ui:
+  en:
+    site_description: Independent, practical guides to choosing and implementing an ERP system in Kuwait — costs, modules, cloud vs on-premise, implementation, data migration, Kuwait payroll and compliance, approvals automation, AI, security and support.
+    skip: Skip to content
+    nav_home: Home
+    nav_guides: Guides
+    nav_faq: FAQ
+    nav_about: About
+    nav_contact: Contact
+    nav_privacy: Privacy
+    nav_extra:
+      - { label: Cost, url: /erp-cost-kuwait/ }
+      - { label: How to choose, url: /how-to-choose-erp-kuwait/ }
+    wa_label: WhatsApp
+    wa_text: "Hi Octonics, I'm reading erpsystemkuwait.com and I'd like to ask about an ERP."
+    default_category: Guides
+    start_here_kicker: Start here
+    start_here_title: The guides most owners and managers read first
+    start_here_sub: Whether you run a trading company in Shuwaikh, a factory in Sabhan or a contracting firm with projects across Kuwait, these answer the first questions.
+    min_read: min read
+    read_guide: Read the guide
+    topics_kicker: Browse by topic
+    topics_title: Everything about ERP in Kuwait, organised
+    faq_title: Quick answers
+    all_faq: See all questions
+    octo_kicker: Who is behind this site
+    octo_title: Published by Octonics Innovations, developers of OctoVyre ERP in Kuwait
+    octo_text: These guides are written by the team that builds and implements OctoVyre, a web-based, AI-integrated ERP developed in Kuwait. We publish them openly so you can choose and implement well — whichever ERP you finally select.
+    octo_button: See OctoVyre ERP
+    octo_fine: "Transparency note: this site is owned and operated by Octonics Innovations, which develops OctoVyre. Guides are editorial; where we mention our own product, we say so."
+    octo_points:
+      - OctoVyre is single-tenant and web-based, with modules from finance and sales to manufacturing, HR and CRM
+      - Policy-based approvals, a full audit trail and a built-in AI assistant with data privacy
+      - No mandatory annual contracts or licence lock-in — Octonics policy
+      - Office in Kuwait City, support Sunday–Thursday
+    footer_blurb: Plain-English guides to choosing and implementing an ERP in Kuwait.
+    disclosure_prefix: "Disclosure: this website is owned and operated by"
+    disclosure_suffix: ", a Kuwait software company that develops OctoVyre ERP. Guides are editorial and mention our own product where relevant."
+    footer_guides: Popular guides
+    footer_site: Site
+    footer_contact: Talk to the team
+    hours: Sunday–Thursday, 9 AM–5 PM (Kuwait)
+    trademark_note: SAP, Oracle, Microsoft Dynamics, Odoo, Zoho, QuickBooks, Tally, Sage and other names are trademarks of their respective owners, mentioned for identification only. erpsystemkuwait.com is not affiliated with them.
+    by: By
+    author_name: Octonics Innovations team
+    updated: Updated
+    on_this_page: On this page
+    faq_inline_title: Frequently asked questions
+    related: Keep reading
+    cta_title: Evaluating an ERP for your company in Kuwait?
+    cta_text: Octonics Innovations develops OctoVyre, a web-based ERP built in Kuwait with policy-based approvals, a complete audit trail, an AI assistant and no mandatory contracts. Tell us about your business and we will tell you honestly whether it fits — and what to look for in any system if it does not.
+    author_box: Written by the team at Octonics Innovations (ISO 9001:2015), Kuwait City, developers of OctoVyre ERP. We update guides when products, regulations or local prices change. Errors or questions? Write to info@octonics.com.
+    all: All
+    phone: Phone
+    address: Office
+    hours_label: Hours
+    contact_card_note: Questions about these guides, or about an ERP for your company — the same team answers both.
+  ar:
+    site_description: أدلة عملية ومستقلة لاختيار وتطبيق نظام ERP في الكويت — التكاليف، الوحدات، سحابي أو محلي، التطبيق، نقل البيانات، الرواتب والامتثال الكويتي، أتمتة الموافقات، الذكاء الاصطناعي، الأمان والدعم.
+    skip: روح للمحتوى
+    nav_home: الرئيسية
+    nav_guides: الأدلة
+    nav_faq: أسئلة شائعة
+    nav_about: من نحن
+    nav_contact: تواصل
+    nav_privacy: الخصوصية
+    nav_extra:
+      - { label: التكلفة, url: /ar/erp-cost-kuwait/ }
+      - { label: شلون تختار, url: /ar/how-to-choose-erp-kuwait/ }
+    wa_label: واتساب
+    wa_text: "السلام عليكم، قاعد أقرأ في erpsystemkuwait.com وأبي أسأل عن نظام ERP."
+    default_category: أدلة
+    start_here_kicker: ابدأ من هني
+    start_here_title: الأدلة اللي أغلب الملاك والمدراء يقرونها أول
+    start_here_sub: سواء تدير شركة تجارية في الشويخ، أو مصنع في صبحان، أو شركة مقاولات بمشاريع في كل الكويت، هذي الأدلة تجاوب على الأسئلة الأولى.
+    min_read: دقايق قراءة
+    read_guide: اقرأ الدليل
+    topics_kicker: تصفح حسب الموضوع
+    topics_title: كل شي عن أنظمة ERP في الكويت، مرتب
+    faq_title: إجابات سريعة
+    all_faq: شوف كل الأسئلة
+    octo_kicker: منو ورا هالموقع
+    octo_title: الموقع من إصدار أوكتونيكس إنوفيشنز، مطوري نظام OctoVyre ERP في الكويت
+    octo_text: هالأدلة كاتبها الفريق اللي يبني ويطبق OctoVyre، نظام ERP ويب متكامل مع الذكاء الاصطناعي مطور في الكويت. ننشرها بشكل مفتوح عشان تختار وتطبق صح — أي كان النظام اللي تختاره بالنهاية.
+    octo_button: شوف OctoVyre ERP
+    octo_fine: "للشفافية: هالموقع مملوك ومُدار من أوكتونيكس إنوفيشنز، اللي تطور OctoVyre. الأدلة تحريرية، وإذا ذكرنا منتجنا نقولها بوضوح."
+    octo_points:
+      - OctoVyre نظام ويب بمستأجر واحد، بوحدات من المالية والمبيعات إلى التصنيع والموارد البشرية وإدارة العملاء
+      - موافقات مبنية على سياسات، سجل تدقيق كامل ومساعد ذكاء اصطناعي مدمج مع خصوصية البيانات
+      - بدون عقود سنوية إلزامية ولا ارتباط برخص — سياسة أوكتونيكس
+      - مكتب في مدينة الكويت، ودعم من الأحد للخميس
+    footer_blurb: أدلة واضحة لاختيار وتطبيق نظام ERP في الكويت.
+    disclosure_prefix: "إفصاح: هالموقع مملوك ومُدار من"
+    disclosure_suffix: "، شركة برمجيات كويتية تطور OctoVyre ERP. الأدلة تحريرية وتذكر منتجنا إذا كان له علاقة بالموضوع."
+    footer_guides: أدلة مهمة
+    footer_site: الموقع
+    footer_contact: كلّم الفريق
+    hours: الأحد–الخميس، 9 الصبح–5 العصر (الكويت)
+    trademark_note: SAP وOracle وMicrosoft Dynamics وOdoo وZoho وQuickBooks وTally وSage وغيرها علامات تجارية لأصحابها، تنذكر للتعريف بس. موقع erpsystemkuwait.com غير مرتبط فيها.
+    by: بقلم
+    author_name: فريق أوكتونيكس إنوفيشنز
+    updated: آخر تحديث
+    on_this_page: في هالصفحة
+    faq_inline_title: أسئلة شائعة
+    related: كمّل قراءة
+    cta_title: تقيّم نظام ERP لشركتك في الكويت؟
+    cta_text: أوكتونيكس إنوفيشنز تطور OctoVyre، نظام ERP ويب مبني في الكويت بموافقات مبنية على سياسات، سجل تدقيق كامل، مساعد ذكاء اصطناعي وبدون عقود إلزامية. كلمنا عن شركتك ونقولك بصراحة إذا يناسبك — وشنو تدور عليه في أي نظام إذا ما ناسب.
+    author_box: كتبه فريق أوكتونيكس إنوفيشنز (ISO 9001:2015)، مدينة الكويت، مطورو OctoVyre ERP. نحدّث الأدلة لما تتغير المنتجات أو الأنظمة أو الأسعار المحلية. عندك ملاحظة أو سؤال؟ راسلنا على info@octonics.com.
+    all: الكل
+    phone: الهاتف
+    address: المكتب
+    hours_label: الدوام
+    contact_card_note: أسئلتك عن الأدلة، أو عن نظام ERP لشركتك — نفس الفريق يجاوب على الاثنين.

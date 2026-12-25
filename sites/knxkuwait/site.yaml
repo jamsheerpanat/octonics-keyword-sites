@@ -1,0 +1,127 @@
+name: KNX Kuwait
+domain: knxkuwait.com
+whatsapp: "96599240074"
+product_url: https://octonics.com/automation/knx-integrator-kuwait/
+trademark_note: true
+theme:
+  primary: "#0E6B4E"
+  primary2: "#0A523C"
+  accent: "#7ED957"
+  ink: "#0F1F1A"
+  bg: "#FFFFFF"
+  soft: "#EEF6F1"
+  font_head: Sora
+  font_body: Inter
+ui:
+  en:
+    site_description: Independent, plain-English guides to KNX home and building automation in Kuwait — how it works, what it costs, how to choose an integrator, and the mistakes to avoid.
+    skip: Skip to content
+    nav_home: Home
+    nav_guides: Guides
+    nav_faq: FAQ
+    nav_about: About
+    nav_contact: Contact
+    nav_privacy: Privacy
+    nav_extra:
+      - { label: KNX cost, url: /knx-cost-kuwait/ }
+      - { label: KNX vs others, url: /knx-vs-wireless-smart-home/ }
+    wa_label: WhatsApp
+    wa_text: "Hi Octonics, I'm reading knxkuwait.com and I'd like to ask about KNX automation."
+    default_category: Guides
+    start_here_kicker: Start here
+    start_here_title: The guides most people read first
+    start_here_sub: If you are planning a villa, renovating, or comparing quotations, these answer the questions that come up in the first week.
+    min_read: min read
+    read_guide: Read the guide
+    topics_kicker: Browse by topic
+    topics_title: Everything about KNX in Kuwait, organised
+    faq_title: Quick answers
+    all_faq: See all questions
+    octo_kicker: Who is behind this site
+    octo_title: Published by Octonics Innovations, a KNX Certified Partner in Kuwait
+    octo_text: These guides are written by the engineering team at Octonics Innovations, who design and commission KNX systems for villas, offices and buildings across Kuwait. We publish them openly so you can make a better decision — whoever you finally choose to install your system.
+    octo_button: See Octonics KNX services
+    octo_fine: "Transparency note: this site is owned and operated by Octonics Innovations. Guides are editorial; where we mention our own services, we say so."
+    octo_points:
+      - KNX Certified Partner, ISO 9001:2015 certified company
+      - Separate KNX line per floor, surge protection and load balancing on every project
+      - German theben components and documented commissioning
+      - Office in Kuwait City, support Sunday–Thursday
+    footer_blurb: Plain-English buyer's guides to KNX smart home and building automation in Kuwait.
+    disclosure_prefix: "Disclosure: this website is owned and operated by"
+    disclosure_suffix: ", a KNX Certified Partner based in Kuwait City. Guides are editorial and mention our own services where relevant."
+    footer_guides: Popular guides
+    footer_site: Site
+    footer_contact: Talk to an engineer
+    hours: Sunday–Thursday, 9 AM–5 PM (Kuwait)
+    trademark_note: KNX® is a registered trademark of KNX Association cvba, Brussels. knxkuwait.com is an independent guide site and is not operated by or affiliated with the KNX Association.
+    by: By
+    author_name: Octonics Innovations engineering team
+    updated: Updated
+    on_this_page: On this page
+    faq_inline_title: Frequently asked questions
+    related: Keep reading
+    cta_title: Planning a KNX project in Kuwait?
+    cta_text: Octonics Innovations designs, installs and commissions KNX systems with a separate bus line per floor, proper surge protection and documented load balancing. Send us your floor plan and we will tell you what is realistic, with no obligation.
+    author_box: Written by the engineering team at Octonics Innovations (KNX Certified Partner, ISO 9001:2015), Kuwait City. We update guides when standards, products or local prices change. Errors or questions? Write to info@octonics.com.
+    all: All
+    phone: Phone
+    address: Office
+    hours_label: Hours
+    contact_card_note: Questions about these guides, or about a KNX project — the same team answers both.
+  ar:
+    site_description: أدلة واضحة وبسيطة عن أتمتة KNX للبيوت والمباني في الكويت — شلون تشتغل، كم تكلف، شلون تختار الشركة، وشنو الأخطاء اللي لازم تتجنبها.
+    skip: روح للمحتوى
+    nav_home: الرئيسية
+    nav_guides: الأدلة
+    nav_faq: أسئلة شائعة
+    nav_about: من نحن
+    nav_contact: تواصل
+    nav_privacy: الخصوصية
+    nav_extra:
+      - { label: تكلفة KNX, url: /ar/knx-cost-kuwait/ }
+      - { label: KNX مقابل غيره, url: /ar/knx-vs-wireless-smart-home/ }
+    wa_label: واتساب
+    wa_text: "السلام عليكم، قاعد أقرأ في knxkuwait.com وأبي أسأل عن أتمتة KNX."
+    default_category: أدلة
+    start_here_kicker: ابدأ من هني
+    start_here_title: الأدلة اللي أغلب الناس يقرونها أول
+    start_here_sub: إذا تخطط لفيلا، أو تجدد بيتك، أو تقارن بين عروض أسعار، هذي الأدلة تجاوب على الأسئلة اللي تطلع في أول أسبوع.
+    min_read: دقايق قراءة
+    read_guide: اقرأ الدليل
+    topics_kicker: تصفح حسب الموضوع
+    topics_title: كل شي عن KNX في الكويت، مرتب
+    faq_title: إجابات سريعة
+    all_faq: شوف كل الأسئلة
+    octo_kicker: منو ورا هالموقع
+    octo_title: الموقع من إصدار أوكتونيكس إنوفيشنز، شريك KNX معتمد في الكويت
+    octo_text: هالأدلة كاتبها فريق الهندسة في أوكتونيكس إنوفيشنز، اللي يصمم ويشغّل أنظمة KNX للفلل والمكاتب والمباني في الكويت. ننشرها بشكل مفتوح عشان تاخذ قرار أفضل — أي كان الشركة اللي تختارها بالنهاية.
+    octo_button: شوف خدمات KNX من أوكتونيكس
+    octo_fine: "للشفافية: هالموقع مملوك ومُدار من أوكتونيكس إنوفيشنز. الأدلة تحريرية، وإذا ذكرنا خدماتنا نقولها بوضوح."
+    octo_points:
+      - شريك KNX معتمد، وشركة حاصلة على ISO 9001:2015
+      - خط KNX مستقل لكل طابق، حماية من الارتفاع المفاجئ للتيار، وتوزيع أحمال صحيح في كل مشروع
+      - مكونات theben الألمانية وتشغيل موثّق
+      - مكتب في مدينة الكويت، ودعم من الأحد للخميس
+    footer_blurb: أدلة شراء واضحة عن البيوت الذكية وأتمتة المباني بنظام KNX في الكويت.
+    disclosure_prefix: "إفصاح: هالموقع مملوك ومُدار من"
+    disclosure_suffix: "، شريك KNX معتمد مقرّه مدينة الكويت. الأدلة تحريرية وتذكر خدماتنا إذا كان لها علاقة بالموضوع."
+    footer_guides: أدلة مهمة
+    footer_site: الموقع
+    footer_contact: كلّم مهندس
+    hours: الأحد–الخميس، 9 الصبح–5 العصر (الكويت)
+    trademark_note: KNX® علامة تجارية مسجلة لجمعية KNX Association cvba في بروكسل. موقع knxkuwait.com موقع أدلة مستقل وما له علاقة بجمعية KNX.
+    by: بقلم
+    author_name: فريق الهندسة في أوكتونيكس إنوفيشنز
+    updated: آخر تحديث
+    on_this_page: في هالصفحة
+    faq_inline_title: أسئلة شائعة
+    related: كمّل قراءة
+    cta_title: تخطط لمشروع KNX في الكويت؟
+    cta_text: أوكتونيكس إنوفيشنز تصمم وتركب وتشغّل أنظمة KNX بخط مستقل لكل طابق، وحماية صحيحة، وتوزيع أحمال موثّق. ارسل لنا المخطط ونقولك شنو الواقعي، بدون أي التزام.
+    author_box: كتبه فريق الهندسة في أوكتونيكس إنوفيشنز (شريك KNX معتمد، ISO 9001:2015)، مدينة الكويت. نحدّث الأدلة لما تتغير المعايير أو المنتجات أو الأسعار المحلية. عندك ملاحظة أو سؤال؟ راسلنا على info@octonics.com.
+    all: الكل
+    phone: الهاتف
+    address: المكتب
+    hours_label: الدوام
+    contact_card_note: أسئلتك عن الأدلة، أو عن مشروع KNX — نفس الفريق يجاوب على الاثنين.

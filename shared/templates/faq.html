@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="art-head">
+  <div class="hero-bg small" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="grid-lines"></i></div>
+  <div class="wrap narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' if lang == 'en' else '/ar/' }}">{{ ui.nav_home }}</a><span>/</span><span aria-current="page">{{ page.title }}</span></nav>
+    <h1 class="reveal">{{ page.h1 or page.title }}</h1>
+    <p class="lead reveal d1">{{ page.description }}</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap narrow">
+    <div class="prose">{{ page.body|safe }}</div>
+    {% for group in page.groups %}
+    <h2 class="faq-group">{{ group.title }}</h2>
+    <div class="faq">
+      {% for f in group["items"] %}<details class="reveal"><summary>{{ f.q }}</summary><div class="faq-a"><p>{{ f.a|safe }}</p></div></details>{% endfor %}
+    </div>
+    {% endfor %}
+    <aside class="cta-box reveal">
+      <p class="kicker">{{ ui.octo_kicker }}</p>
+      <h3>{{ ui.cta_title }}</h3>
+      <p>{{ ui.cta_text }}</p>
+      <div class="hero-cta">
+        <a class="btn btn-p" href="{{ site.product_url }}" rel="noopener">{{ ui.octo_button }}</a>
+        <a class="btn btn-wa" href="https://wa.me/{{ site.whatsapp }}?text={{ ui.wa_text|urlencode }}" rel="noopener" target="_blank">{{ ui.wa_label }}</a>
+      </div>
+    </aside>
+  </div>
+</section>
+{% endblock %}

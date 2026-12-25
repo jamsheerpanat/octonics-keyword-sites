@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KNX lighting control: switching, dimming and DALI explained | KNX Kuwait</title>
+<meta name="description" content="How lighting is controlled in a KNX home — switching, phase dimming, 0-10 V, DALI and tunable white — and how to decide which method each room needs.">
+<meta name="keywords" content="KNX lighting control, KNX DALI gateway, DALI lighting Kuwait, dimming LED KNX, tunable white, smart lighting villa"><link rel="canonical" href="https://knxkuwait.com/knx-lighting-dali/">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="alternate" hreflang="en" href="https://knxkuwait.com/knx-lighting-dali/">
+<link rel="alternate" hreflang="ar" href="https://knxkuwait.com/ar/knx-lighting-dali/"><link rel="alternate" hreflang="x-default" href="https://knxkuwait.com/knx-lighting-dali/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KNX Kuwait">
+<meta property="og:title" content="KNX lighting control: switching, dimming and DALI explained">
+<meta property="og:description" content="How lighting is controlled in a KNX home — switching, phase dimming, 0-10 V, DALI and tunable white — and how to decide which method each room needs.">
+<meta property="og:url" content="https://knxkuwait.com/knx-lighting-dali/">
+<meta property="og:image" content="https://knxkuwait.com/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_KW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E6B4E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<style>
+:root{--p:#0E6B4E;--p2:#0A523C;--acc:#7ED957;--ink:#0F1F1A;--bg:#FFFFFF;--soft:#EEF6F1;--fh:'Sora',sans-serif;--fb:'Inter',sans-serif;}
+</style>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.octonics.com/#organization",
+   "name": "Octonics Innovations",
+   "url": "https://www.octonics.com",
+   "telephone": "+965 99240074",
+   "email": "info@octonics.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tower 3, 2nd Floor, Office No. 5, Street 22",
+    "addressLocality": "Kuwait City",
+    "addressCountry": "KW"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://knxkuwait.com/#website",
+   "url": "https://knxkuwait.com",
+   "name": "KNX Kuwait",
+   "description": "Independent, plain-English guides to KNX home and building automation in Kuwait — how it works, what it costs, how to choose an integrator, and the mistakes to avoid.",
+   "inLanguage": [
+    "en",
+    "ar"
+   ],
+   "publisher": {
+    "@id": "https://www.octonics.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://knxkuwait.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://knxkuwait.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "KNX lighting control: switching, dimming and DALI explained",
+     "item": "https://knxkuwait.com/knx-lighting-dali/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://knxkuwait.com/knx-lighting-dali/#article",
+   "headline": "KNX lighting control: switching, dimming and DALI explained",
+   "description": "How lighting is controlled in a KNX home — switching, phase dimming, 0-10 V, DALI and tunable white — and how to decide which method each room needs.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "wordCount": 652,
+   "mainEntityOfPage": "https://knxkuwait.com/knx-lighting-dali/",
+   "image": "https://knxkuwait.com/og.png",
+   "author": {
+    "@type": "Organization",
+    "name": "Octonics Innovations engineering team",
+    "url": "https://knxkuwait.com"
+   },
+   "publisher": {
+    "@id": "https://www.octonics.com/#organization"
+   },
+   "about": [
+    "KNX lighting control",
+    "KNX DALI gateway",
+    "DALI lighting Kuwait",
+    "dimming LED KNX",
+    "tunable white",
+    "smart lighting villa"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is DALI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "DALI (Digital Addressable Lighting Interface) is a separate standard for controlling luminaire drivers digitally. A KNX–DALI gateway lets a KNX system address up to 64 drivers per DALI line individually or in groups, with smooth dimming and fault reporting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do my LED lights flicker when dimmed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually a mismatch between the dimmer type and the LED driver (for example a leading-edge dimmer on a trailing-edge driver), or a load below the dimmer's minimum. DALI avoids this entirely by telling the driver the level digitally."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is tunable white worth it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In bedrooms, living areas and a majlis used at all hours, many owners find warm light in the evening and cooler light by day genuinely improves comfort. It costs more per luminaire, so use it selectively."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body class="article lang-en">
+<div class="progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="/" aria-label="KNX Kuwait"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 217 46" width="217" height="46" role="img" aria-label="knxkuwait"><defs><linearGradient id="gk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E6B4E"/><stop offset="1" stop-color="#0A523C"/></linearGradient></defs><rect x="0" y="1" width="44" height="44" rx="11" fill="url(#gk)"/><path d="M9 28 H35" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M22 28 V15" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="12" cy="28" r="3.6" fill="#7ED957"/><circle cx="32" cy="28" r="3.6" fill="#7ED957"/><circle cx="22" cy="13" r="4" fill="#fff"/><path fill="#0F1F1A" d="M55.6 30.5H61.3V25.3L62.5 23.9L67.0 30.5H73.6L66.8 20.6L73.3 12.9H66.7L61.4 19.2H61.3V5.7H55.6Z M80.0 21.0C80.0 18.6 81.2 17.4 83.0 17.4C84.8 17.4 85.8 18.6 85.8 20.7V30.5H91.6V19.5C91.6 15.1 89.3 12.6 85.5 12.6C82.9 12.6 81.1 13.8 79.9 15.8V12.9H74.3V30.5H80.0Z M92.6 30.5H98.8L100.2 28.3C100.8 27.2 101.4 26.3 101.9 25.3C102.5 26.3 103.0 27.2 103.6 28.3L104.9 30.5H111.1L105.1 21.4L110.9 12.9H104.8L103.6 15.0C103.0 16.0 102.5 16.9 102.0 17.8C101.5 16.9 101.0 16.0 100.4 15.0L99.2 12.9H93.1L98.8 21.5Z"/><path fill="#0E6B4E" d="M119.0 30.5H122.4V24.5L124.0 22.8L129.8 30.5H133.9L126.6 20.8L133.4 13.4H129.4L122.7 20.6H122.4V7.7H119.0Z M142.3 30.7C144.7 30.7 146.5 29.6 147.6 27.2L147.6 30.5H150.8V13.4H147.4V23.5C147.4 26.2 145.7 27.8 143.5 27.8C141.2 27.8 139.8 26.3 139.8 23.8V13.4H136.5V24.2C136.5 28.5 138.8 30.7 142.3 30.7Z M159.0 30.5H162.4L164.5 23.1C165.0 21.4 165.5 19.3 166.0 17.2C166.5 19.3 167.0 21.3 167.5 23.1L169.6 30.5H173.0L178.1 13.4H174.5L172.7 20.5C172.2 22.4 171.6 24.5 171.1 27.1C170.6 24.5 170.0 22.3 169.6 20.5L167.7 13.4H164.3L162.5 20.5C162.0 22.4 161.4 24.6 160.9 27.1C160.4 24.5 159.8 22.3 159.3 20.5L157.5 13.4H153.9Z M186.0 30.9C188.8 30.9 190.4 29.5 191.1 28.1H191.2V30.5H194.5V19.1C194.5 14.2 190.6 13.2 187.8 13.2C184.8 13.2 181.9 14.4 180.7 17.4L183.9 18.3C184.4 17.1 185.6 15.9 187.9 15.9C190.0 15.9 191.1 17.0 191.1 18.9V19.0C191.1 20.2 189.8 20.2 186.8 20.6C183.6 20.9 180.2 21.8 180.2 25.7C180.2 29.0 182.8 30.9 186.0 30.9ZM186.8 28.2C184.9 28.2 183.5 27.3 183.5 25.7C183.5 23.9 185.1 23.3 187.0 23.0C188.0 22.9 190.6 22.6 191.1 22.1V24.3C191.1 26.3 189.5 28.2 186.8 28.2Z M199.0 30.5H202.4V13.4H199.0ZM200.7 10.8C201.9 10.8 202.8 9.9 202.8 8.8C202.8 7.7 201.9 6.8 200.7 6.8C199.5 6.8 198.6 7.7 198.6 8.8C198.6 9.9 199.5 10.8 200.7 10.8Z M214.2 13.4H210.8V9.3H207.4V13.4H204.9V16.1H207.4V26.1C207.4 29.0 209.2 30.7 212.3 30.7C213.1 30.7 213.9 30.6 214.7 30.4L214.1 27.7C213.7 27.8 213.0 27.9 212.6 27.9C211.3 27.9 210.8 27.2 210.8 25.9V16.1H214.2Z"/></svg></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/guides/">Guides</a>
+<a href="/knx-cost-kuwait/">KNX cost</a><a href="/knx-vs-wireless-smart-home/">KNX vs others</a>      <a href="/faq/">FAQ</a>
+      <a href="/about/">About</a>
+    </nav>
+    <div class="hdr-actions">
+<a class="lang" href="/ar/knx-lighting-dali/" lang="ar" hreflang="ar">العربية</a>      <a class="btn btn-wa" href="https://wa.me/96599240074?text=Hi%20Octonics%2C%20I%27m%20reading%20knxkuwait.com%20and%20I%27d%20like%20to%20ask%20about%20KNX%20automation." target="_blank" rel="noopener">WhatsApp</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="art">
+  <header class="art-head">
+    <div class="hero-bg small" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="grid-lines"></i></div>
+    <div class="wrap narrow">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+<span>/</span><a href="/guides/">Guides</a>        <span>/</span><span aria-current="page">KNX lighting control: switching, dimming and DALI explained</span>
+      </nav>
+<p class="kicker reveal">Design &amp; installation</p>      <h1 class="reveal d1">KNX lighting control: switching, dimming and DALI explained</h1>
+      <p class="lead reveal d2">How lighting is controlled in a KNX home — switching, phase dimming, 0-10 V, DALI and tunable white — and how to decide which method each room needs.</p>
+      <p class="art-meta reveal d3">
+        <span>By Octonics Innovations engineering team</span><span>·</span>
+        <time datetime="2026-12-25">Updated 2026-12-25</time><span>·</span>
+        <span>3 min read</span>
+      </p>
+    </div>
+  </header>
+
+  <div class="wrap art-grid">
+    <details class="toc" open>
+      <summary class="toc-title">On this page</summary>
+      <ol><li><a href="#four-ways-knx-controls-a-light">Four ways KNX controls a light</a></li><li><a href="#why-dali-dominates-in-premium-villas">Why DALI dominates in premium villas</a></li><li><a href="#allocating-methods-room-by-room">Allocating methods room by room</a></li><li><a href="#presence-and-daylight">Presence and daylight</a></li><li><a href="#scenes-that-actually-get-used">Scenes that actually get used</a></li><li><a href="#common-lighting-mistakes-in-knx-projects">Common lighting mistakes in KNX projects</a></li></ol>
+      <a class="btn btn-wa toc-cta" href="https://wa.me/96599240074?text=Hi%20Octonics%2C%20I%27m%20reading%20knxkuwait.com%20and%20I%27d%20like%20to%20ask%20about%20KNX%20automation." rel="noopener" target="_blank">WhatsApp</a>
+    </details>
+    <div class="prose">
+      <p>Lighting is where a KNX system is most visible, and where the design choices — switch, dim, DALI, tunable white — have the biggest effect on both comfort and budget. This guide explains the methods, their costs, and a simple way to allocate them room by room.</p>
+<h2 id="four-ways-knx-controls-a-light">Four ways KNX controls a light</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>How it works</th>
+<th>Best for</th>
+<th>Cost per circuit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Switching</strong></td>
+<td>A relay in a switch actuator turns the circuit on/off</td>
+<td>Task lighting, stores, service areas, outdoor</td>
+<td>Lowest</td>
+</tr>
+<tr>
+<td><strong>Phase dimming</strong></td>
+<td>A dimming actuator chops the mains waveform (leading or trailing edge)</td>
+<td>Small numbers of dimmable LED/halogen circuits</td>
+<td>Medium–high</td>
+</tr>
+<tr>
+<td><strong>0–10 V / 1–10 V</strong></td>
+<td>An analogue control signal to a compatible driver</td>
+<td>Older driver types, some linear fixtures</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td><strong>DALI</strong></td>
+<td>A digital bus to each driver through a KNX–DALI gateway; each driver addressable</td>
+<td>Many dimmed circuits, cove/linear LED, tunable white, large majlis</td>
+<td>Medium per circuit, low above ~40 circuits</td>
+</tr>
+</tbody>
+</table>
+<h2 id="why-dali-dominates-in-premium-villas">Why DALI dominates in premium villas</h2>
+<p>Phase dimmers are fine for a handful of circuits, but LED drivers are picky: minimum loads, compatibility lists, flicker at low levels. Above a few dozen dimmed circuits, a <strong>KNX–DALI gateway</strong> becomes both cheaper and better:</p>
+<ul>
+<li>Each driver gets a digital level command, so <strong>dimming is smooth down to 1%</strong> with no flicker.</li>
+<li>Grouping and scenes are configured in software; you can regroup a ceiling without rewiring.</li>
+<li>The gateway reports <strong>lamp and driver failures</strong> to the panel — useful for coves you cannot see into.</li>
+<li><strong>Tunable white</strong> (DALI DT8) adjusts colour temperature from one channel.</li>
+<li>Wiring is simpler: a DALI pair runs around the ceiling instead of a separate mains circuit per group to the cabinet.</li>
+</ul>
+<p>The trade-off: DALI drivers cost more than standard ones, and the lighting supplier and the integrator must coordinate the driver specification before fixtures are ordered. That coordination step is where projects go wrong — insist on a driver schedule signed by both.</p>
+<h2 id="allocating-methods-room-by-room">Allocating methods room by room</h2>
+<ul>
+<li><strong>Majlis, diwaniya, living, dining, master bedroom:</strong> DALI, with 4–8 groups per room (cove, downlights, wall washers, feature, table).</li>
+<li><strong>Other bedrooms:</strong> phase dimming or DALI depending on circuit count; tunable white optional.</li>
+<li><strong>Kitchen:</strong> switched task lighting plus one dimmed ambient group.</li>
+<li><strong>Bathrooms:</strong> switched, with presence-based night level (which requires a dimmable circuit — so often one DALI group).</li>
+<li><strong>Corridors, stairs:</strong> dimmable (for night paths), presence-controlled.</li>
+<li><strong>Service areas, garages, stores:</strong> switched, presence-controlled.</li>
+<li><strong>Façade and garden:</strong> switched on an astronomical schedule; feature uplights dimmable if desired.</li>
+</ul>
+<h2 id="presence-and-daylight">Presence and daylight</h2>
+<p>Two functions pay for themselves quickly:</p>
+<ol>
+<li><strong>Presence detection</strong> in any room nobody &ldquo;owns&rdquo; — corridors, bathrooms, stores, staff areas, staircases. Lights that switch themselves off are the single most reliable energy saving in a villa with staff and children.</li>
+<li><strong>Daylight-dependent control</strong> near large glazed areas: the detector measures brightness and holds a constant level, dimming artificial light as the sun comes in.</li>
+</ol>
+<h2 id="scenes-that-actually-get-used">Scenes that actually get used</h2>
+<p>Keep scene names short and few: <em>Guests, Dinner, TV, Relax, Clean, Off</em>. Put the same scenes on every keypad in the room, in the same order. Assign the &ldquo;all off&rdquo; to a long press of the top button so nobody has to think. Plan a tuning visit after move-in — the perfect levels are found by living there, not on paper.</p>
+<h2 id="common-lighting-mistakes-in-knx-projects">Common lighting mistakes in KNX projects</h2>
+<ul class="checklist">
+<li>Buying luminaires before the dimming method is decided.</li>
+<li>Mixing driver types on one dimmer channel.</li>
+<li>Dimming everything, including places that only need on/off.</li>
+<li>No neutral at the keypad box when a mains-powered device was planned there.</li>
+<li>Overloading DALI lines (64 addresses per line is a hard limit; design for 50).</li>
+<li>No lamp-failure reporting on coves.</li>
+</ul>
+
+<p>Octonics Innovations publishes this guide and offers <a href="https://octonics.com/automation/smart-lighting-control-kuwait/">smart lighting control</a> and <a href="https://octonics.com/automation/dali-lighting-control-kuwait/">DALI lighting control</a> as part of its KNX projects in Kuwait. Whoever you work with, get the driver schedule agreed before anything is ordered — it is the step that saves the most grief.</p>
+
+      <section class="faq-block">
+        <h2 id="faq">Frequently asked questions</h2>
+        <div class="faq">
+<details><summary>What is DALI?</summary><div class="faq-a"><p>DALI (Digital Addressable Lighting Interface) is a separate standard for controlling luminaire drivers digitally. A KNX–DALI gateway lets a KNX system address up to 64 drivers per DALI line individually or in groups, with smooth dimming and fault reporting.</p></div></details><details><summary>Why do my LED lights flicker when dimmed?</summary><div class="faq-a"><p>Usually a mismatch between the dimmer type and the LED driver (for example a leading-edge dimmer on a trailing-edge driver), or a load below the dimmer&#39;s minimum. DALI avoids this entirely by telling the driver the level digitally.</p></div></details><details><summary>Is tunable white worth it?</summary><div class="faq-a"><p>In bedrooms, living areas and a majlis used at all hours, many owners find warm light in the evening and cooler light by day genuinely improves comfort. It costs more per luminaire, so use it selectively.</p></div></details>        </div>
+      </section>
+
+      <aside class="cta-box reveal">
+        <p class="kicker">Who is behind this site</p>
+        <h3>Planning a KNX project in Kuwait?</h3>
+        <p>Octonics Innovations designs, installs and commissions KNX systems with a separate bus line per floor, proper surge protection and documented load balancing. Send us your floor plan and we will tell you what is realistic, with no obligation.</p>
+        <div class="hero-cta">
+          <a class="btn btn-p" href="https://octonics.com/automation/knx-integrator-kuwait/" rel="noopener">See Octonics KNX services</a>
+          <a class="btn btn-wa" href="https://wa.me/96599240074?text=Hi%20Octonics%2C%20I%27m%20reading%20knxkuwait.com%20and%20I%27d%20like%20to%20ask%20about%20KNX%20automation." rel="noopener" target="_blank">WhatsApp</a>
+        </div>
+      </aside>
+      <p class="author-box">Written by the engineering team at Octonics Innovations (KNX Certified Partner, ISO 9001:2015), Kuwait City. We update guides when standards, products or local prices change. Errors or questions? Write to info@octonics.com.</p>
+    </div>
+  </div>
+
+  <section class="sec sec-soft">
+    <div class="wrap">
+      <div class="sec-head"><h2>Keep reading</h2></div>
+      <div class="cards">
+        <a class="card reveal" href="/knx-villa-design-guide/"><span class="card-cat">Design &amp; installation</span><h3>Designing KNX for a Kuwait villa: a room-by-room guide</h3><p>What to automate in each part of a Kuwaiti villa — majlis, living areas, bedrooms, kitchen, diwaniya, outdoor — with practical device counts, scene ideas and the mistakes to avoid.</p><span class="card-meta">4 min read</span></a>
+        <a class="card reveal" href="/knx-line-per-floor-topology/"><span class="card-cat">Design &amp; installation</span><h3>Why a separate KNX line per floor matters: topology, bus load and reliability</h3><p>The single biggest difference between a professional KNX installation and a cheap one is invisible — the bus topology. Here is what lines, areas, couplers and bus load mean, and why one line per floor is the right design for a Kuwaiti villa.</p><span class="card-meta">4 min read</span></a>
+        <a class="card reveal" href="/knx-surge-protection-kuwait/"><span class="card-cat">Design &amp; installation</span><h3>Protecting a KNX installation in Kuwait: surges, heat, dust and power quality</h3><p>Kuwait&#39;s climate and grid are hard on electronics. What surge protection, cabinet design and power arrangements a KNX system needs here, and what to ask your integrator.</p><span class="card-meta">3 min read</span></a>
+      </div>
+    </div>
+  </section>
+</article>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <div class="logo logo-ftr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 217 46" width="217" height="46" role="img" aria-label="knxkuwait"><defs><linearGradient id="gk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E6B4E"/><stop offset="1" stop-color="#0A523C"/></linearGradient></defs><rect x="0" y="1" width="44" height="44" rx="11" fill="url(#gk)"/><path d="M9 28 H35" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M22 28 V15" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="12" cy="28" r="3.6" fill="#7ED957"/><circle cx="32" cy="28" r="3.6" fill="#7ED957"/><circle cx="22" cy="13" r="4" fill="#fff"/><path fill="#ffffff" d="M55.6 30.5H61.3V25.3L62.5 23.9L67.0 30.5H73.6L66.8 20.6L73.3 12.9H66.7L61.4 19.2H61.3V5.7H55.6Z M80.0 21.0C80.0 18.6 81.2 17.4 83.0 17.4C84.8 17.4 85.8 18.6 85.8 20.7V30.5H91.6V19.5C91.6 15.1 89.3 12.6 85.5 12.6C82.9 12.6 81.1 13.8 79.9 15.8V12.9H74.3V30.5H80.0Z M92.6 30.5H98.8L100.2 28.3C100.8 27.2 101.4 26.3 101.9 25.3C102.5 26.3 103.0 27.2 103.6 28.3L104.9 30.5H111.1L105.1 21.4L110.9 12.9H104.8L103.6 15.0C103.0 16.0 102.5 16.9 102.0 17.8C101.5 16.9 101.0 16.0 100.4 15.0L99.2 12.9H93.1L98.8 21.5Z"/><path fill="#7ED957" d="M119.0 30.5H122.4V24.5L124.0 22.8L129.8 30.5H133.9L126.6 20.8L133.4 13.4H129.4L122.7 20.6H122.4V7.7H119.0Z M142.3 30.7C144.7 30.7 146.5 29.6 147.6 27.2L147.6 30.5H150.8V13.4H147.4V23.5C147.4 26.2 145.7 27.8 143.5 27.8C141.2 27.8 139.8 26.3 139.8 23.8V13.4H136.5V24.2C136.5 28.5 138.8 30.7 142.3 30.7Z M159.0 30.5H162.4L164.5 23.1C165.0 21.4 165.5 19.3 166.0 17.2C166.5 19.3 167.0 21.3 167.5 23.1L169.6 30.5H173.0L178.1 13.4H174.5L172.7 20.5C172.2 22.4 171.6 24.5 171.1 27.1C170.6 24.5 170.0 22.3 169.6 20.5L167.7 13.4H164.3L162.5 20.5C162.0 22.4 161.4 24.6 160.9 27.1C160.4 24.5 159.8 22.3 159.3 20.5L157.5 13.4H153.9Z M186.0 30.9C188.8 30.9 190.4 29.5 191.1 28.1H191.2V30.5H194.5V19.1C194.5 14.2 190.6 13.2 187.8 13.2C184.8 13.2 181.9 14.4 180.7 17.4L183.9 18.3C184.4 17.1 185.6 15.9 187.9 15.9C190.0 15.9 191.1 17.0 191.1 18.9V19.0C191.1 20.2 189.8 20.2 186.8 20.6C183.6 20.9 180.2 21.8 180.2 25.7C180.2 29.0 182.8 30.9 186.0 30.9ZM186.8 28.2C184.9 28.2 183.5 27.3 183.5 25.7C183.5 23.9 185.1 23.3 187.0 23.0C188.0 22.9 190.6 22.6 191.1 22.1V24.3C191.1 26.3 189.5 28.2 186.8 28.2Z M199.0 30.5H202.4V13.4H199.0ZM200.7 10.8C201.9 10.8 202.8 9.9 202.8 8.8C202.8 7.7 201.9 6.8 200.7 6.8C199.5 6.8 198.6 7.7 198.6 8.8C198.6 9.9 199.5 10.8 200.7 10.8Z M214.2 13.4H210.8V9.3H207.4V13.4H204.9V16.1H207.4V26.1C207.4 29.0 209.2 30.7 212.3 30.7C213.1 30.7 213.9 30.6 214.7 30.4L214.1 27.7C213.7 27.8 213.0 27.9 212.6 27.9C211.3 27.9 210.8 27.2 210.8 25.9V16.1H214.2Z"/></svg></div>
+        <p>Plain-English buyer&#39;s guides to KNX smart home and building automation in Kuwait.</p>
+        <p class="disclosure">Disclosure: this website is owned and operated by <a href="https://www.octonics.com" rel="noopener">Octonics Innovations</a>, a KNX Certified Partner based in Kuwait City. Guides are editorial and mention our own services where relevant.</p>
+      </div>
+      <div>
+        <h4>Popular guides</h4>
+        <ul><li><a href="/what-is-knx/">What is KNX? A plain-English guide for Kuwait homeowners</a></li><li><a href="/knx-cost-kuwait/">How much does KNX cost in Kuwait? Realistic ranges and what drives the price</a></li><li><a href="/knx-vs-wireless-smart-home/">KNX vs wireless smart home systems (Zigbee, Z-Wave, Wi-Fi): which is right for a Kuwait home?</a></li><li><a href="/how-to-choose-knx-integrator-kuwait/">How to choose a KNX integrator in Kuwait: 12 questions to ask before you sign</a></li><li><a href="/knx-villa-design-guide/">Designing KNX for a Kuwait villa: a room-by-room guide</a></li><li><a href="/knx-line-per-floor-topology/">Why a separate KNX line per floor matters: topology, bus load and reliability</a></li></ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to an engineer</h4>
+        <ul class="contact-list">
+          <li><a href="https://wa.me/96599240074" rel="noopener">WhatsApp +965 9924 0074</a></li>
+          <li><a href="tel:+96599240074">+965 9924 0074</a></li>
+          <li><a href="mailto:info@octonics.com">info@octonics.com</a></li>
+          <li>Sunday–Thursday, 9 AM–5 PM (Kuwait)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <p>© 2026 KNX Kuwait · Octonics Innovations, Kuwait City.</p>
+<p class="tm">KNX® is a registered trademark of KNX Association cvba, Brussels. knxkuwait.com is an independent guide site and is not operated by or affiliated with the KNX Association.</p>    </div>
+  </div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

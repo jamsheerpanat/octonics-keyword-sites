@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | {{ site.name }}</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+<style>:root{--p:{{ site.theme.primary }};--p2:{{ site.theme.primary2 }};--acc:{{ site.theme.accent }};--ink:{{ site.theme.ink }};--bg:{{ site.theme.bg }};--soft:{{ site.theme.soft }};--fh:'{{ site.theme.font_head }}',sans-serif;--fb:'{{ site.theme.font_body }}',sans-serif;}</style>
+</head>
+<body>
+<main class="notfound">
+  <div class="logo">{{ logo_svg|safe }}</div>
+  <h1>404</h1>
+  <p>This page doesn't exist — but the guides do.</p>
+  <p><a class="btn btn-p" href="/">English guides</a> <a class="btn btn-ghost" href="/ar/">الأدلة بالعربي</a></p>
+</main>
+</body>
+</html>

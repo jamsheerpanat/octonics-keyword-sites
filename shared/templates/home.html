@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }}{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="grid-lines"></i></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="kicker reveal">{{ page.hero_kicker }}</p>
+      <h1 class="reveal d1">{{ page.hero_title|safe }}</h1>
+      <p class="lead reveal d2">{{ page.hero_lead }}</p>
+      <div class="hero-cta reveal d3">
+        <a class="btn btn-p" href="{{ page.hero_primary_url }}">{{ page.hero_primary }}</a>
+        <a class="btn btn-ghost" href="{{ '/guides/' if lang == 'en' else '/ar/guides/' }}">{{ page.hero_secondary }}</a>
+      </div>
+      {% if page.hero_points %}
+      <ul class="hero-points reveal d4">{% for pt in page.hero_points %}<li>{{ pt }}</li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+    <div class="hero-art reveal d2" aria-hidden="true">{{ hero_svg|safe }}</div>
+  </div>
+</section>
+
+{% if page.hero_strip %}
+<section class="strip">
+  <div class="wrap strip-in">
+    {% for s in page.hero_strip %}<div class="strip-item reveal"><strong>{{ s.big }}</strong><span>{{ s.small }}</span></div>{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">{{ ui.start_here_kicker }}</p>
+      <h2>{{ ui.start_here_title }}</h2>
+      <p class="sub">{{ ui.start_here_sub }}</p>
+    </div>
+    <div class="cards">
+      {% for a in featured %}
+      <a class="card reveal" href="{{ a.url }}">
+        <span class="card-cat">{{ a.category }}</span>
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.description }}</p>
+        <span class="card-meta">{{ a.reading_min }} {{ ui.min_read }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-soft">
+  <div class="wrap prose-wide">
+    {{ page.body|safe }}
+  </div>
+</section>
+
+{% if page.steps %}
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">{{ page.steps_kicker }}</p><h2>{{ page.steps_title }}</h2></div>
+    <ol class="steps">
+      {% for s in page.steps %}
+      <li class="reveal"><span class="num">{{ loop.index }}</span><div><h3>{{ s.title }}</h3><p>{{ s.text }}</p>{% if s.url %}<a href="{{ s.url }}" class="more">{{ ui.read_guide }} →</a>{% endif %}</div></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+{% endif %}
+
+<section class="sec sec-dark">
+  <div class="wrap">
+    <div class="sec-head light"><p class="kicker">{{ ui.topics_kicker }}</p><h2>{{ ui.topics_title }}</h2></div>
+    <div class="topics">
+      {% for cat, items in categories.items() %}
+      <div class="topic reveal">
+        <h3>{{ cat }}</h3>
+        <ul>{% for a in items %}<li><a href="{{ a.url }}">{{ a.title }}</a></li>{% endfor %}</ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if page.faq %}
+<section class="sec">
+  <div class="wrap narrow">
+    <div class="sec-head"><p class="kicker">FAQ</p><h2>{{ ui.faq_title }}</h2></div>
+    <div class="faq">
+      {% for f in page.faq %}
+      <details class="reveal"><summary>{{ f.q }}</summary><div class="faq-a"><p>{{ f.a }}</p></div></details>
+      {% endfor %}
+    </div>
+    <p class="center"><a class="more" href="{{ '/faq/' if lang == 'en' else '/ar/faq/' }}">{{ ui.all_faq }} →</a></p>
+  </div>
+</section>
+{% endif %}
+
+<section class="sec sec-soft">
+  <div class="wrap">
+    <div class="octo-box reveal">
+      <div class="octo-copy">
+        <p class="kicker">{{ ui.octo_kicker }}</p>
+        <h2>{{ ui.octo_title }}</h2>
+        <p>{{ ui.octo_text }}</p>
+        <div class="hero-cta">
+          <a class="btn btn-p" href="{{ site.product_url }}" rel="noopener">{{ ui.octo_button }}</a>
+          <a class="btn btn-wa" href="https://wa.me/{{ site.whatsapp }}?text={{ ui.wa_text|urlencode }}" rel="noopener" target="_blank">{{ ui.wa_label }}</a>
+        </div>
+        <p class="fine">{{ ui.octo_fine }}</p>
+      </div>
+      <ul class="octo-points">{% for pt in ui.octo_points %}<li>{{ pt }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+{% endblock %}

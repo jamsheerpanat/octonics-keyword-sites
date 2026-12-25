@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}" dir="{{ dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ page.title }} | {{ site.name }}{% endblock %}</title>
+<meta name="description" content="{{ page.description }}">
+{% if page.keywords %}<meta name="keywords" content="{{ page.keywords|join(', ') }}">{% endif %}
+<link rel="canonical" href="{{ base_url }}{{ page.url }}">
+{% if page.noindex %}<meta name="robots" content="noindex,follow">{% else %}<meta name="robots" content="index,follow,max-image-preview:large">{% endif %}
+<link rel="alternate" hreflang="{{ lang }}" href="{{ base_url }}{{ page.url }}">
+{% if page.alt_lang_url %}<link rel="alternate" hreflang="{{ 'ar' if lang == 'en' else 'en' }}" href="{{ base_url }}{{ page.alt_lang_url }}">{% endif %}
+<link rel="alternate" hreflang="x-default" href="{{ base_url }}{{ page.url if lang == 'en' else (page.alt_lang_url or '/') }}">
+<meta property="og:type" content="{{ 'article' if page.type in ['article','comparison'] else 'website' }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="{{ base_url }}{{ page.url }}">
+<meta property="og:image" content="{{ base_url }}/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="{{ 'ar_KW' if lang == 'ar' else 'en_KW' }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="{{ site.theme.primary }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family={{ site.theme.font_head|replace(' ', '+') }}:wght@500;600;700;800&family={{ site.theme.font_body|replace(' ', '+') }}:wght@400;500;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<style>
+:root{--p:{{ site.theme.primary }};--p2:{{ site.theme.primary2 }};--acc:{{ site.theme.accent }};--ink:{{ site.theme.ink }};--bg:{{ site.theme.bg }};--soft:{{ site.theme.soft }};--fh:'{{ site.theme.font_head }}',sans-serif;--fb:'{{ site.theme.font_body }}',sans-serif;}
+{% if lang == 'ar' %}:root{--fh:'Tajawal',sans-serif;--fb:'Tajawal',sans-serif;}{% endif %}
+</style>
+<script type="application/ld+json">{{ jsonld|tojson_pretty|safe }}</script>
+</head>
+<body class="{{ page.type }} lang-{{ lang }}">
+<div class="progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">{{ ui.skip }}</a>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="{{ '/' if lang == 'en' else '/ar/' }}" aria-label="{{ site.name }}">{{ logo_svg|safe }}</a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{ '/' if lang == 'en' else '/ar/' }}">{{ ui.nav_home }}</a>
+      <a href="{{ '/guides/' if lang == 'en' else '/ar/guides/' }}">{{ ui.nav_guides }}</a>
+      {% for item in ui.nav_extra %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}
+      <a href="{{ '/faq/' if lang == 'en' else '/ar/faq/' }}">{{ ui.nav_faq }}</a>
+      <a href="{{ '/about/' if lang == 'en' else '/ar/about/' }}">{{ ui.nav_about }}</a>
+    </nav>
+    <div class="hdr-actions">
+      {% if page.alt_lang_url %}<a class="lang" href="{{ page.alt_lang_url }}" lang="{{ 'ar' if lang == 'en' else 'en' }}" hreflang="{{ 'ar' if lang == 'en' else 'en' }}">{{ 'العربية' if lang == 'en' else 'English' }}</a>{% endif %}
+      <a class="btn btn-wa" href="https://wa.me/{{ site.whatsapp }}?text={{ ui.wa_text|urlencode }}" target="_blank" rel="noopener">{{ ui.wa_label }}</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <div class="logo logo-ftr">{{ logo_dark|safe }}</div>
+        <p>{{ ui.footer_blurb }}</p>
+        <p class="disclosure">{{ ui.disclosure_prefix }} <a href="https://www.octonics.com" rel="noopener">Octonics Innovations</a>{{ ui.disclosure_suffix }}</p>
+      </div>
+      <div>
+        <h4>{{ ui.footer_guides }}</h4>
+        <ul>{% for a in articles[:6] %}<li><a href="{{ a.url }}">{{ a.title }}</a></li>{% endfor %}</ul>
+      </div>
+      <div>
+        <h4>{{ ui.footer_site }}</h4>
+        <ul>
+          <li><a href="{{ '/guides/' if lang == 'en' else '/ar/guides/' }}">{{ ui.nav_guides }}</a></li>
+          <li><a href="{{ '/faq/' if lang == 'en' else '/ar/faq/' }}">{{ ui.nav_faq }}</a></li>
+          <li><a href="{{ '/about/' if lang == 'en' else '/ar/about/' }}">{{ ui.nav_about }}</a></li>
+          <li><a href="{{ '/contact/' if lang == 'en' else '/ar/contact/' }}">{{ ui.nav_contact }}</a></li>
+          <li><a href="{{ '/privacy/' if lang == 'en' else '/ar/privacy/' }}">{{ ui.nav_privacy }}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>{{ ui.footer_contact }}</h4>
+        <ul class="contact-list">
+          <li><a href="https://wa.me/{{ site.whatsapp }}" rel="noopener">WhatsApp +965 9924 0074</a></li>
+          <li><a href="tel:+96599240074">+965 9924 0074</a></li>
+          <li><a href="mailto:info@octonics.com">info@octonics.com</a></li>
+          <li>{{ ui.hours }}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <p>© {{ today[:4] }} {{ site.name }} · Octonics Innovations, Kuwait City.</p>
+      {% if site.trademark_note %}<p class="tm">{{ ui.trademark_note }}</p>{% endif %}
+    </div>
+  </div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

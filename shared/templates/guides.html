@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="art-head">
+  <div class="hero-bg small" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="grid-lines"></i></div>
+  <div class="wrap narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' if lang == 'en' else '/ar/' }}">{{ ui.nav_home }}</a><span>/</span><span aria-current="page">{{ page.title }}</span></nav>
+    <h1 class="reveal">{{ page.h1 or page.title }}</h1>
+    <p class="lead reveal d1">{{ page.description }}</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="filter" role="tablist">
+      <button class="chip on" data-cat="*">{{ ui.all }}</button>
+      {% for cat in categories %}<button class="chip" data-cat="{{ cat }}">{{ cat }}</button>{% endfor %}
+    </div>
+    <div class="cards" id="guide-list">
+      {% for a in articles %}
+      <a class="card reveal" href="{{ a.url }}" data-cat="{{ a.category }}">
+        <span class="card-cat">{{ a.category }}</span>
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.description }}</p>
+        <span class="card-meta">{{ a.reading_min }} {{ ui.min_read }} · {{ ui.updated }} {{ a.updated }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="sec sec-soft"><div class="wrap prose-wide">{{ page.body|safe }}</div></section>
+{% endblock %}

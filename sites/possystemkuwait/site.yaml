@@ -1,0 +1,127 @@
+name: POS System Kuwait
+domain: possystemkuwait.com
+whatsapp: "96599240074"
+product_url: https://octonics.com/products/octonext/
+trademark_note: true
+theme:
+  primary: "#0F4C81"
+  primary2: "#0B3A63"
+  accent: "#F97316"
+  ink: "#0B1A2B"
+  bg: "#FFFFFF"
+  soft: "#F1F5F9"
+  font_head: Plus Jakarta Sans
+  font_body: Inter
+ui:
+  en:
+    site_description: Independent, practical guides to choosing a POS system in Kuwait — restaurants, cafés, retail and supermarkets — costs, KNET and payments, cloud vs offline, hardware, inventory, reports, multi-branch and support.
+    skip: Skip to content
+    nav_home: Home
+    nav_guides: Guides
+    nav_faq: FAQ
+    nav_about: About
+    nav_contact: Contact
+    nav_privacy: Privacy
+    nav_extra:
+      - { label: Cost, url: /pos-system-cost-kuwait/ }
+      - { label: How to choose, url: /how-to-choose-pos-system-kuwait/ }
+    wa_label: WhatsApp
+    wa_text: "Hi Octonics, I'm reading possystemkuwait.com and I'd like to ask about a POS system."
+    default_category: Guides
+    start_here_kicker: Start here
+    start_here_title: The guides most owners read first
+    start_here_sub: Opening a café in Salmiya, a boutique in The Avenues, or replacing a POS that keeps failing at peak hour — these answer the first questions.
+    min_read: min read
+    read_guide: Read the guide
+    topics_kicker: Browse by topic
+    topics_title: Everything about POS in Kuwait, organised
+    faq_title: Quick answers
+    all_faq: See all questions
+    octo_kicker: Who is behind this site
+    octo_title: Published by Octonics Innovations, makers of OctoNext POS in Kuwait
+    octo_text: These guides are written by the team that builds and supports OctoNext, a cloud POS made in Kuwait for restaurants, cafés and retail. We publish them openly so you can choose well — whichever POS you finally pick.
+    octo_button: See OctoNext POS
+    octo_fine: "Transparency note: this site is owned and operated by Octonics Innovations, which develops OctoNext POS. Guides are editorial; where we mention our own product, we say so."
+    octo_points:
+      - OctoNext runs on iPad, Windows, Android and the web, with owner apps for business health
+      - Built in Kuwait for KD pricing in fils, bilingual receipts and local payments
+      - No mandatory annual contracts or lock-in — Octonics policy
+      - Office in Kuwait City, support Sunday–Thursday
+    footer_blurb: Plain-English buyer's guides to POS systems for Kuwaiti restaurants, cafés and shops.
+    disclosure_prefix: "Disclosure: this website is owned and operated by"
+    disclosure_suffix: ", a Kuwait software company that develops OctoNext POS. Guides are editorial and mention our own product where relevant."
+    footer_guides: Popular guides
+    footer_site: Site
+    footer_contact: Talk to the team
+    hours: Sunday–Thursday, 9 AM–5 PM (Kuwait)
+    trademark_note: KNET, Talabat, Deliveroo, Apple, iPad, Windows, Android, Square, Foodics, Loyverse, Odoo and other names are trademarks of their respective owners, mentioned for identification only. possystemkuwait.com is not affiliated with them.
+    by: By
+    author_name: Octonics Innovations team
+    updated: Updated
+    on_this_page: On this page
+    faq_inline_title: Frequently asked questions
+    related: Keep reading
+    cta_title: Choosing a POS for your business in Kuwait?
+    cta_text: Octonics Innovations builds OctoNext, a cloud POS made in Kuwait that runs on iPad, Windows, Android and the web, with owner apps and no mandatory contracts. Tell us about your business and we will tell you honestly whether it fits — and what to look for if it does not.
+    author_box: Written by the team at Octonics Innovations (ISO 9001:2015), Kuwait City, developers of OctoNext POS. We update guides when products, regulations or local prices change. Errors or questions? Write to info@octonics.com.
+    all: All
+    phone: Phone
+    address: Office
+    hours_label: Hours
+    contact_card_note: Questions about these guides, or about a POS for your business — the same team answers both.
+  ar:
+    site_description: أدلة عملية ومستقلة لاختيار نظام نقاط البيع (الكاشير) في الكويت — مطاعم وكافيهات ومحلات وجمعيات — التكاليف، كي نت والدفع، سحابي أو أوفلاين، الأجهزة، المخزون، التقارير، الفروع والدعم.
+    skip: روح للمحتوى
+    nav_home: الرئيسية
+    nav_guides: الأدلة
+    nav_faq: أسئلة شائعة
+    nav_about: من نحن
+    nav_contact: تواصل
+    nav_privacy: الخصوصية
+    nav_extra:
+      - { label: التكلفة, url: /ar/pos-system-cost-kuwait/ }
+      - { label: شلون تختار, url: /ar/how-to-choose-pos-system-kuwait/ }
+    wa_label: واتساب
+    wa_text: "السلام عليكم، قاعد أقرأ في possystemkuwait.com وأبي أسأل عن نظام كاشير."
+    default_category: أدلة
+    start_here_kicker: ابدأ من هني
+    start_here_title: الأدلة اللي أغلب أصحاب المحلات يقرونها أول
+    start_here_sub: تفتح كافيه بالسالمية، أو بوتيك في الأفنيوز، أو تبدّل كاشير يعلّق وقت الزحمة — هذي الأدلة تجاوب على الأسئلة الأولى.
+    min_read: دقايق قراءة
+    read_guide: اقرأ الدليل
+    topics_kicker: تصفح حسب الموضوع
+    topics_title: كل شي عن أنظمة الكاشير في الكويت، مرتب
+    faq_title: إجابات سريعة
+    all_faq: شوف كل الأسئلة
+    octo_kicker: منو ورا هالموقع
+    octo_title: الموقع من إصدار أوكتونيكس إنوفيشنز، مطوري نظام OctoNext POS في الكويت
+    octo_text: هالأدلة كاتبها الفريق اللي يبني ويدعم OctoNext، نظام كاشير سحابي مصنوع في الكويت للمطاعم والكافيهات والمحلات. ننشرها بشكل مفتوح عشان تختار صح — أي كان النظام اللي تختاره بالنهاية.
+    octo_button: شوف OctoNext POS
+    octo_fine: "للشفافية: هالموقع مملوك ومُدار من أوكتونيكس إنوفيشنز، اللي تطور OctoNext POS. الأدلة تحريرية، وإذا ذكرنا منتجنا نقولها بوضوح."
+    octo_points:
+      - OctoNext يشتغل على آيباد وويندوز وأندرويد والويب، مع تطبيقات لصاحب المحل لمتابعة صحة البزنس
+      - مبني في الكويت لأسعار الدينار بالفلس، فواتير بلغتين ووسائل الدفع المحلية
+      - بدون عقود سنوية إلزامية ولا ارتباط — سياسة أوكتونيكس
+      - مكتب في مدينة الكويت، ودعم من الأحد للخميس
+    footer_blurb: أدلة شراء واضحة لأنظمة نقاط البيع للمطاعم والكافيهات والمحلات الكويتية.
+    disclosure_prefix: "إفصاح: هالموقع مملوك ومُدار من"
+    disclosure_suffix: "، شركة برمجيات كويتية تطور OctoNext POS. الأدلة تحريرية وتذكر منتجنا إذا كان له علاقة بالموضوع."
+    footer_guides: أدلة مهمة
+    footer_site: الموقع
+    footer_contact: كلّم الفريق
+    hours: الأحد–الخميس، 9 الصبح–5 العصر (الكويت)
+    trademark_note: كي نت وطلبات وديليفرو وApple وiPad وWindows وAndroid وSquare وFoodics وLoyverse وOdoo وغيرها علامات تجارية لأصحابها، تنذكر للتعريف بس. موقع possystemkuwait.com غير مرتبط فيها.
+    by: بقلم
+    author_name: فريق أوكتونيكس إنوفيشنز
+    updated: آخر تحديث
+    on_this_page: في هالصفحة
+    faq_inline_title: أسئلة شائعة
+    related: كمّل قراءة
+    cta_title: تختار كاشير لمحلك في الكويت؟
+    cta_text: أوكتونيكس إنوفيشنز تبني OctoNext، نظام كاشير سحابي مصنوع في الكويت يشتغل على آيباد وويندوز وأندرويد والويب، مع تطبيقات لصاحب المحل وبدون عقود إلزامية. كلمنا عن محلك ونقولك بصراحة إذا يناسبك — وشنو تدور عليه إذا ما ناسب.
+    author_box: كتبه فريق أوكتونيكس إنوفيشنز (ISO 9001:2015)، مدينة الكويت، مطورو OctoNext POS. نحدّث الأدلة لما تتغير المنتجات أو الأنظمة أو الأسعار المحلية. عندك ملاحظة أو سؤال؟ راسلنا على info@octonics.com.
+    all: الكل
+    phone: الهاتف
+    address: المكتب
+    hours_label: الدوام
+    contact_card_note: أسئلتك عن الأدلة، أو عن كاشير لمحلك — نفس الفريق يجاوب على الاثنين.

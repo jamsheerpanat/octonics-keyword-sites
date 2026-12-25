@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="art-head">
+  <div class="hero-bg small" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="grid-lines"></i></div>
+  <div class="wrap narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' if lang == 'en' else '/ar/' }}">{{ ui.nav_home }}</a><span>/</span><span aria-current="page">{{ page.title }}</span></nav>
+    <h1 class="reveal">{{ page.h1 or page.title }}</h1>
+    <p class="lead reveal d1">{{ page.description }}</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap contact-grid">
+    <div class="prose">{{ page.body|safe }}</div>
+    <aside class="contact-card reveal">
+      <h3>Octonics Innovations</h3>
+      <p class="fine">{{ ui.contact_card_note }}</p>
+      <a class="btn btn-wa big" href="https://wa.me/{{ site.whatsapp }}?text={{ ui.wa_text|urlencode }}" rel="noopener" target="_blank">{{ ui.wa_label }} · +965 9924 0074</a>
+      <ul class="contact-list">
+        <li><strong>{{ ui.phone }}</strong> <a href="tel:+96599240074">+965 9924 0074</a> · <a href="tel:+96555547992">+965 5554 7992</a></li>
+        <li><strong>Email</strong> <a href="mailto:info@octonics.com">info@octonics.com</a></li>
+        <li><strong>{{ ui.address }}</strong> Tower 3, 2nd Floor, Office No. 5, Street 22, Kuwait City</li>
+        <li><strong>{{ ui.hours_label }}</strong> {{ ui.hours }}</li>
+        <li><strong>Web</strong> <a href="https://www.octonics.com" rel="noopener">www.octonics.com</a></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why a separate KNX line per floor matters: topology, bus load and reliability | KNX Kuwait</title>
+<meta name="description" content="The single biggest difference between a professional KNX installation and a cheap one is invisible — the bus topology. Here is what lines, areas, couplers and bus load mean, and why one line per floor is the right design for a Kuwaiti villa.">
+<meta name="keywords" content="KNX topology, KNX line coupler, KNX bus load, KNX line per floor, KNX power supply, KNX design rules"><link rel="canonical" href="https://knxkuwait.com/knx-line-per-floor-topology/">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="alternate" hreflang="en" href="https://knxkuwait.com/knx-line-per-floor-topology/">
+<link rel="alternate" hreflang="ar" href="https://knxkuwait.com/ar/knx-line-per-floor-topology/"><link rel="alternate" hreflang="x-default" href="https://knxkuwait.com/knx-line-per-floor-topology/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KNX Kuwait">
+<meta property="og:title" content="Why a separate KNX line per floor matters: topology, bus load and reliability">
+<meta property="og:description" content="The single biggest difference between a professional KNX installation and a cheap one is invisible — the bus topology. Here is what lines, areas, couplers and bus load mean, and why one line per floor is the right design for a Kuwaiti villa.">
+<meta property="og:url" content="https://knxkuwait.com/knx-line-per-floor-topology/">
+<meta property="og:image" content="https://knxkuwait.com/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_KW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E6B4E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<style>
+:root{--p:#0E6B4E;--p2:#0A523C;--acc:#7ED957;--ink:#0F1F1A;--bg:#FFFFFF;--soft:#EEF6F1;--fh:'Sora',sans-serif;--fb:'Inter',sans-serif;}
+</style>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.octonics.com/#organization",
+   "name": "Octonics Innovations",
+   "url": "https://www.octonics.com",
+   "telephone": "+965 99240074",
+   "email": "info@octonics.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tower 3, 2nd Floor, Office No. 5, Street 22",
+    "addressLocality": "Kuwait City",
+    "addressCountry": "KW"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://knxkuwait.com/#website",
+   "url": "https://knxkuwait.com",
+   "name": "KNX Kuwait",
+   "description": "Independent, plain-English guides to KNX home and building automation in Kuwait — how it works, what it costs, how to choose an integrator, and the mistakes to avoid.",
+   "inLanguage": [
+    "en",
+    "ar"
+   ],
+   "publisher": {
+    "@id": "https://www.octonics.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://knxkuwait.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://knxkuwait.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Why a separate KNX line per floor matters: topology, bus load and reliability",
+     "item": "https://knxkuwait.com/knx-line-per-floor-topology/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://knxkuwait.com/knx-line-per-floor-topology/#article",
+   "headline": "Why a separate KNX line per floor matters: topology, bus load and reliability",
+   "description": "The single biggest difference between a professional KNX installation and a cheap one is invisible — the bus topology. Here is what lines, areas, couplers and bus load mean, and why one line per floor is the right design for a Kuwaiti villa.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "wordCount": 835,
+   "mainEntityOfPage": "https://knxkuwait.com/knx-line-per-floor-topology/",
+   "image": "https://knxkuwait.com/og.png",
+   "author": {
+    "@type": "Organization",
+    "name": "Octonics Innovations engineering team",
+    "url": "https://knxkuwait.com"
+   },
+   "publisher": {
+    "@id": "https://www.octonics.com/#organization"
+   },
+   "about": [
+    "KNX topology",
+    "KNX line coupler",
+    "KNX bus load",
+    "KNX line per floor",
+    "KNX power supply",
+    "KNX design rules"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many devices can one KNX line carry?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A line segment supports up to 64 bus devices; with repeaters a line can reach 256. In practice a well-designed line is loaded to roughly 60–70% of the power supply's capacity so there is headroom for future additions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a line per floor cost a lot more?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Each extra line needs a power supply and a line coupler — a small fraction of a villa budget. It is one of the cheapest reliability upgrades in the whole project."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if one line fails?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only that line is affected; the other floors keep working. On a single-line design, one short circuit or failed power supply takes the entire house down."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body class="article lang-en">
+<div class="progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="/" aria-label="KNX Kuwait"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 217 46" width="217" height="46" role="img" aria-label="knxkuwait"><defs><linearGradient id="gk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E6B4E"/><stop offset="1" stop-color="#0A523C"/></linearGradient></defs><rect x="0" y="1" width="44" height="44" rx="11" fill="url(#gk)"/><path d="M9 28 H35" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M22 28 V15" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="12" cy="28" r="3.6" fill="#7ED957"/><circle cx="32" cy="28" r="3.6" fill="#7ED957"/><circle cx="22" cy="13" r="4" fill="#fff"/><path fill="#0F1F1A" d="M55.6 30.5H61.3V25.3L62.5 23.9L67.0 30.5H73.6L66.8 20.6L73.3 12.9H66.7L61.4 19.2H61.3V5.7H55.6Z M80.0 21.0C80.0 18.6 81.2 17.4 83.0 17.4C84.8 17.4 85.8 18.6 85.8 20.7V30.5H91.6V19.5C91.6 15.1 89.3 12.6 85.5 12.6C82.9 12.6 81.1 13.8 79.9 15.8V12.9H74.3V30.5H80.0Z M92.6 30.5H98.8L100.2 28.3C100.8 27.2 101.4 26.3 101.9 25.3C102.5 26.3 103.0 27.2 103.6 28.3L104.9 30.5H111.1L105.1 21.4L110.9 12.9H104.8L103.6 15.0C103.0 16.0 102.5 16.9 102.0 17.8C101.5 16.9 101.0 16.0 100.4 15.0L99.2 12.9H93.1L98.8 21.5Z"/><path fill="#0E6B4E" d="M119.0 30.5H122.4V24.5L124.0 22.8L129.8 30.5H133.9L126.6 20.8L133.4 13.4H129.4L122.7 20.6H122.4V7.7H119.0Z M142.3 30.7C144.7 30.7 146.5 29.6 147.6 27.2L147.6 30.5H150.8V13.4H147.4V23.5C147.4 26.2 145.7 27.8 143.5 27.8C141.2 27.8 139.8 26.3 139.8 23.8V13.4H136.5V24.2C136.5 28.5 138.8 30.7 142.3 30.7Z M159.0 30.5H162.4L164.5 23.1C165.0 21.4 165.5 19.3 166.0 17.2C166.5 19.3 167.0 21.3 167.5 23.1L169.6 30.5H173.0L178.1 13.4H174.5L172.7 20.5C172.2 22.4 171.6 24.5 171.1 27.1C170.6 24.5 170.0 22.3 169.6 20.5L167.7 13.4H164.3L162.5 20.5C162.0 22.4 161.4 24.6 160.9 27.1C160.4 24.5 159.8 22.3 159.3 20.5L157.5 13.4H153.9Z M186.0 30.9C188.8 30.9 190.4 29.5 191.1 28.1H191.2V30.5H194.5V19.1C194.5 14.2 190.6 13.2 187.8 13.2C184.8 13.2 181.9 14.4 180.7 17.4L183.9 18.3C184.4 17.1 185.6 15.9 187.9 15.9C190.0 15.9 191.1 17.0 191.1 18.9V19.0C191.1 20.2 189.8 20.2 186.8 20.6C183.6 20.9 180.2 21.8 180.2 25.7C180.2 29.0 182.8 30.9 186.0 30.9ZM186.8 28.2C184.9 28.2 183.5 27.3 183.5 25.7C183.5 23.9 185.1 23.3 187.0 23.0C188.0 22.9 190.6 22.6 191.1 22.1V24.3C191.1 26.3 189.5 28.2 186.8 28.2Z M199.0 30.5H202.4V13.4H199.0ZM200.7 10.8C201.9 10.8 202.8 9.9 202.8 8.8C202.8 7.7 201.9 6.8 200.7 6.8C199.5 6.8 198.6 7.7 198.6 8.8C198.6 9.9 199.5 10.8 200.7 10.8Z M214.2 13.4H210.8V9.3H207.4V13.4H204.9V16.1H207.4V26.1C207.4 29.0 209.2 30.7 212.3 30.7C213.1 30.7 213.9 30.6 214.7 30.4L214.1 27.7C213.7 27.8 213.0 27.9 212.6 27.9C211.3 27.9 210.8 27.2 210.8 25.9V16.1H214.2Z"/></svg></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/guides/">Guides</a>
+<a href="/knx-cost-kuwait/">KNX cost</a><a href="/knx-vs-wireless-smart-home/">KNX vs others</a>      <a href="/faq/">FAQ</a>
+      <a href="/about/">About</a>
+    </nav>
+    <div class="hdr-actions">
+<a class="lang" href="/ar/knx-line-per-floor-topology/" lang="ar" hreflang="ar">العربية</a>      <a class="btn btn-wa" href="https://wa.me/96599240074?text=Hi%20Octonics%2C%20I%27m%20reading%20knxkuwait.com%20and%20I%27d%20like%20to%20ask%20about%20KNX%20automation." target="_blank" rel="noopener">WhatsApp</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="art">
+  <header class="art-head">
+    <div class="hero-bg small" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="grid-lines"></i></div>
+    <div class="wrap narrow">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+<span>/</span><a href="/guides/">Guides</a>        <span>/</span><span aria-current="page">Why a separate KNX line per floor matters: topology, bus load and reliability</span>
+      </nav>
+<p class="kicker reveal">Design &amp; installation</p>      <h1 class="reveal d1">Why a separate KNX line per floor matters: topology, bus load and reliability</h1>
+      <p class="lead reveal d2">The single biggest difference between a professional KNX installation and a cheap one is invisible — the bus topology. Here is what lines, areas, couplers and bus load mean, and why one line per floor is the right design for a Kuwaiti villa.</p>
+      <p class="art-meta reveal d3">
+        <span>By Octonics Innovations engineering team</span><span>·</span>
+        <time datetime="2026-12-25">Updated 2026-12-25</time><span>·</span>
+        <span>4 min read</span>
+      </p>
+    </div>
+  </header>
+
+  <div class="wrap art-grid">
+    <details class="toc" open>
+      <summary class="toc-title">On this page</summary>
+      <ol><li><a href="#the-knx-topology-rules-briefly">The KNX topology rules, briefly</a></li><li><a href="#what-bus-load-means-and-why-it-matters">What “bus load” means and why it matters</a></li><li><a href="#why-one-line-per-floor-is-the-right-default-in-kuwait">Why one line per floor is the right default in Kuwait</a></li><li><a href="#what-a-good-topology-drawing-shows">What a good topology drawing shows</a></li><li><a href="#main-line-ip-and-the-app">Main line, IP and the app</a></li><li><a href="#checklist-to-hand-to-your-contractor">Checklist to hand to your contractor</a></li></ol>
+      <a class="btn btn-wa toc-cta" href="https://wa.me/96599240074?text=Hi%20Octonics%2C%20I%27m%20reading%20knxkuwait.com%20and%20I%27d%20like%20to%20ask%20about%20KNX%20automation." rel="noopener" target="_blank">WhatsApp</a>
+    </details>
+    <div class="prose">
+      <p>If you remember one technical thing from this website, make it this: <strong>ask for the topology drawing</strong>. Keypads and apps are what you see, but the arrangement of lines, couplers and power supplies is what decides whether the system is still reliable in ten years.</p>
+<h2 id="the-knx-topology-rules-briefly">The KNX topology rules, briefly</h2>
+<p>KNX twisted-pair systems are organised hierarchically:</p>
+<ul>
+<li>A <strong>line</strong> is one bus segment with its own power supply. It can hold up to 64 devices (256 with repeaters), with a maximum cable length of 1,000 m per segment, 350 m between a device and its power supply, and 700 m between any two devices.</li>
+<li>Up to 15 lines connect to a <strong>main line</strong> through <strong>line couplers</strong>, forming an <strong>area</strong>.</li>
+<li>Up to 15 areas connect through area couplers to a <strong>backbone</strong>.</li>
+</ul>
+<p>A villa rarely needs more than one area, but it almost always needs more than one line. Each line coupler also acts as a filter: traffic that only concerns the ground floor stays on the ground-floor line instead of flooding the whole system.</p>
+<h2 id="what-bus-load-means-and-why-it-matters">What &ldquo;bus load&rdquo; means and why it matters</h2>
+<p>Every device draws a small current from the bus — typically 5 to 12 mA, more for touch panels and some sensors. A standard 640 mA power supply can therefore power perhaps 50–60 typical devices with a safety margin. Add the cable losses over long runs, the higher temperatures in Kuwaiti cabinets, and the devices you will add in five years, and a line that was &ldquo;fine&rdquo; at handover becomes marginal.</p>
+<p>Symptoms of an overloaded or badly balanced line:</p>
+<ul>
+<li>Keypads that occasionally do not respond or respond twice.</li>
+<li>Devices that reset when a large scene is triggered.</li>
+<li>Random telegrams lost; schedules that sometimes fail.</li>
+<li>Difficulty programming devices at the far end of the cable.</li>
+</ul>
+<p>These are the faults clients describe as &ldquo;the system is unstable&rdquo;, and they are almost never the fault of the KNX standard.</p>
+<h2 id="why-one-line-per-floor-is-the-right-default-in-kuwait">Why one line per floor is the right default in Kuwait</h2>
+<div class="cols">
+<div>
+<h4 id="load-balancing">Load balancing</h4>
+<p>Villas here are large; a three-floor house with 150–250 bus devices simply cannot sit on one line. Splitting by floor divides the load naturally and keeps each power supply comfortably within range.</p>
+</div>
+<div>
+<h4 id="cable-length">Cable length</h4>
+<p>Bus cable runs from a single central cabinet to the far corner of a basement majlis and the roof terrace quickly approach the limits. A cabinet per floor keeps runs short.</p>
+</div>
+<div>
+<h4 id="fault-isolation">Fault isolation</h4>
+<p>A damaged cable in a renovation on the first floor, or a failed power supply, affects one floor — not the whole family&rsquo;s AC on a July night.</p>
+</div>
+<div>
+<h4 id="future-changes">Future changes</h4>
+<p>Adding a new room, an annex or a diwaniya extension means extending one line or adding a new one, not re-engineering the whole system.</p>
+</div>
+</div>
+<h2 id="what-a-good-topology-drawing-shows">What a good topology drawing shows</h2>
+<p>Ask any bidder for a one-page diagram with:</p>
+<ol>
+<li>The main line, its power supply and the IP interface/router.</li>
+<li>One line per floor (or per large area), each with its own power supply and line coupler.</li>
+<li>The number of devices and the calculated current per line, with headroom.</li>
+<li>Surge protection points on the bus and the mains (see <a href="/knx-surge-protection-kuwait/">protecting KNX in Kuwait</a>).</li>
+<li>Cabinet locations and the cable routes between them.</li>
+</ol>
+<p>If a company cannot produce this, they have not designed anything yet — they have made a shopping list.</p>
+<div class="note">
+<p><strong>Why do some integrators skip it?</strong> A single-line design saves a few hundred dinars in couplers and power supplies and makes the quotation look leaner. Owners rarely know to ask. The cost shows up later as service calls and &ldquo;unstable&rdquo; systems. Octonics Innovations, which publishes this site, treats a separate line per floor, surge protection and documented load balancing as standard on every project — you can read how it approaches <a href="https://octonics.com/automation/knx-integrator-kuwait/">KNX integration</a> — but the point of this guide is that you should demand it from <strong>any</strong> integrator.</p>
+</div>
+<h2 id="main-line-ip-and-the-app">Main line, IP and the app</h2>
+<p>The main line usually carries the line couplers, a KNX/IP router or interface (for programming and the phone app) and any central logic or visualisation server. Keep it lightly loaded; it is the backbone. For remote access, the IP device sits behind your router with a secure connection (KNX IP Secure or a VPN), never with a port simply opened to the internet. More on that in <a href="/knx-maintenance-and-upgrades/">living with KNX: maintenance and security</a>.</p>
+<h2 id="checklist-to-hand-to-your-contractor">Checklist to hand to your contractor</h2>
+<ul class="checklist">
+<li>One bus cable loop per floor, terminating in that floor's cabinet; no cross-floor daisy chains.</li>
+<li>Bus cable kept away from mains cable runs where possible, and never in the same conduit as high-current loads.</li>
+<li>Spare bus cable to every room — a loop in the ceiling costs almost nothing today and saves opening walls later.</li>
+<li>Cabinets sized with 30% spare DIN rail space.</li>
+<li>Labelled cable ends at both sides before the walls are closed.</li>
+</ul>
+
+<p>Topology is step one of a reliable system. Step two is protecting it from the Kuwaiti environment — read on in <a href="/knx-surge-protection-kuwait/">surge, heat and power quality</a>.</p>
+
+      <section class="faq-block">
+        <h2 id="faq">Frequently asked questions</h2>
+        <div class="faq">
+<details><summary>How many devices can one KNX line carry?</summary><div class="faq-a"><p>A line segment supports up to 64 bus devices; with repeaters a line can reach 256. In practice a well-designed line is loaded to roughly 60–70% of the power supply&#39;s capacity so there is headroom for future additions.</p></div></details><details><summary>Does a line per floor cost a lot more?</summary><div class="faq-a"><p>No. Each extra line needs a power supply and a line coupler — a small fraction of a villa budget. It is one of the cheapest reliability upgrades in the whole project.</p></div></details><details><summary>What happens if one line fails?</summary><div class="faq-a"><p>Only that line is affected; the other floors keep working. On a single-line design, one short circuit or failed power supply takes the entire house down.</p></div></details>        </div>
+      </section>
+
+      <aside class="cta-box reveal">
+        <p class="kicker">Who is behind this site</p>
+        <h3>Planning a KNX project in Kuwait?</h3>
+        <p>Octonics Innovations designs, installs and commissions KNX systems with a separate bus line per floor, proper surge protection and documented load balancing. Send us your floor plan and we will tell you what is realistic, with no obligation.</p>
+        <div class="hero-cta">
+          <a class="btn btn-p" href="https://octonics.com/automation/knx-integrator-kuwait/" rel="noopener">See Octonics KNX services</a>
+          <a class="btn btn-wa" href="https://wa.me/96599240074?text=Hi%20Octonics%2C%20I%27m%20reading%20knxkuwait.com%20and%20I%27d%20like%20to%20ask%20about%20KNX%20automation." rel="noopener" target="_blank">WhatsApp</a>
+        </div>
+      </aside>
+      <p class="author-box">Written by the engineering team at Octonics Innovations (KNX Certified Partner, ISO 9001:2015), Kuwait City. We update guides when standards, products or local prices change. Errors or questions? Write to info@octonics.com.</p>
+    </div>
+  </div>
+
+  <section class="sec sec-soft">
+    <div class="wrap">
+      <div class="sec-head"><h2>Keep reading</h2></div>
+      <div class="cards">
+        <a class="card reveal" href="/knx-villa-design-guide/"><span class="card-cat">Design &amp; installation</span><h3>Designing KNX for a Kuwait villa: a room-by-room guide</h3><p>What to automate in each part of a Kuwaiti villa — majlis, living areas, bedrooms, kitchen, diwaniya, outdoor — with practical device counts, scene ideas and the mistakes to avoid.</p><span class="card-meta">4 min read</span></a>
+        <a class="card reveal" href="/knx-surge-protection-kuwait/"><span class="card-cat">Design &amp; installation</span><h3>Protecting a KNX installation in Kuwait: surges, heat, dust and power quality</h3><p>Kuwait&#39;s climate and grid are hard on electronics. What surge protection, cabinet design and power arrangements a KNX system needs here, and what to ask your integrator.</p><span class="card-meta">3 min read</span></a>
+        <a class="card reveal" href="/knx-lighting-dali/"><span class="card-cat">Design &amp; installation</span><h3>KNX lighting control: switching, dimming and DALI explained</h3><p>How lighting is controlled in a KNX home — switching, phase dimming, 0-10 V, DALI and tunable white — and how to decide which method each room needs.</p><span class="card-meta">3 min read</span></a>
+      </div>
+    </div>
+  </section>
+</article>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <div class="logo logo-ftr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 217 46" width="217" height="46" role="img" aria-label="knxkuwait"><defs><linearGradient id="gk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E6B4E"/><stop offset="1" stop-color="#0A523C"/></linearGradient></defs><rect x="0" y="1" width="44" height="44" rx="11" fill="url(#gk)"/><path d="M9 28 H35" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M22 28 V15" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="12" cy="28" r="3.6" fill="#7ED957"/><circle cx="32" cy="28" r="3.6" fill="#7ED957"/><circle cx="22" cy="13" r="4" fill="#fff"/><path fill="#ffffff" d="M55.6 30.5H61.3V25.3L62.5 23.9L67.0 30.5H73.6L66.8 20.6L73.3 12.9H66.7L61.4 19.2H61.3V5.7H55.6Z M80.0 21.0C80.0 18.6 81.2 17.4 83.0 17.4C84.8 17.4 85.8 18.6 85.8 20.7V30.5H91.6V19.5C91.6 15.1 89.3 12.6 85.5 12.6C82.9 12.6 81.1 13.8 79.9 15.8V12.9H74.3V30.5H80.0Z M92.6 30.5H98.8L100.2 28.3C100.8 27.2 101.4 26.3 101.9 25.3C102.5 26.3 103.0 27.2 103.6 28.3L104.9 30.5H111.1L105.1 21.4L110.9 12.9H104.8L103.6 15.0C103.0 16.0 102.5 16.9 102.0 17.8C101.5 16.9 101.0 16.0 100.4 15.0L99.2 12.9H93.1L98.8 21.5Z"/><path fill="#7ED957" d="M119.0 30.5H122.4V24.5L124.0 22.8L129.8 30.5H133.9L126.6 20.8L133.4 13.4H129.4L122.7 20.6H122.4V7.7H119.0Z M142.3 30.7C144.7 30.7 146.5 29.6 147.6 27.2L147.6 30.5H150.8V13.4H147.4V23.5C147.4 26.2 145.7 27.8 143.5 27.8C141.2 27.8 139.8 26.3 139.8 23.8V13.4H136.5V24.2C136.5 28.5 138.8 30.7 142.3 30.7Z M159.0 30.5H162.4L164.5 23.1C165.0 21.4 165.5 19.3 166.0 17.2C166.5 19.3 167.0 21.3 167.5 23.1L169.6 30.5H173.0L178.1 13.4H174.5L172.7 20.5C172.2 22.4 171.6 24.5 171.1 27.1C170.6 24.5 170.0 22.3 169.6 20.5L167.7 13.4H164.3L162.5 20.5C162.0 22.4 161.4 24.6 160.9 27.1C160.4 24.5 159.8 22.3 159.3 20.5L157.5 13.4H153.9Z M186.0 30.9C188.8 30.9 190.4 29.5 191.1 28.1H191.2V30.5H194.5V19.1C194.5 14.2 190.6 13.2 187.8 13.2C184.8 13.2 181.9 14.4 180.7 17.4L183.9 18.3C184.4 17.1 185.6 15.9 187.9 15.9C190.0 15.9 191.1 17.0 191.1 18.9V19.0C191.1 20.2 189.8 20.2 186.8 20.6C183.6 20.9 180.2 21.8 180.2 25.7C180.2 29.0 182.8 30.9 186.0 30.9ZM186.8 28.2C184.9 28.2 183.5 27.3 183.5 25.7C183.5 23.9 185.1 23.3 187.0 23.0C188.0 22.9 190.6 22.6 191.1 22.1V24.3C191.1 26.3 189.5 28.2 186.8 28.2Z M199.0 30.5H202.4V13.4H199.0ZM200.7 10.8C201.9 10.8 202.8 9.9 202.8 8.8C202.8 7.7 201.9 6.8 200.7 6.8C199.5 6.8 198.6 7.7 198.6 8.8C198.6 9.9 199.5 10.8 200.7 10.8Z M214.2 13.4H210.8V9.3H207.4V13.4H204.9V16.1H207.4V26.1C207.4 29.0 209.2 30.7 212.3 30.7C213.1 30.7 213.9 30.6 214.7 30.4L214.1 27.7C213.7 27.8 213.0 27.9 212.6 27.9C211.3 27.9 210.8 27.2 210.8 25.9V16.1H214.2Z"/></svg></div>
+        <p>Plain-English buyer&#39;s guides to KNX smart home and building automation in Kuwait.</p>
+        <p class="disclosure">Disclosure: this website is owned and operated by <a href="https://www.octonics.com" rel="noopener">Octonics Innovations</a>, a KNX Certified Partner based in Kuwait City. Guides are editorial and mention our own services where relevant.</p>
+      </div>
+      <div>
+        <h4>Popular guides</h4>
+        <ul><li><a href="/what-is-knx/">What is KNX? A plain-English guide for Kuwait homeowners</a></li><li><a href="/knx-cost-kuwait/">How much does KNX cost in Kuwait? Realistic ranges and what drives the price</a></li><li><a href="/knx-vs-wireless-smart-home/">KNX vs wireless smart home systems (Zigbee, Z-Wave, Wi-Fi): which is right for a Kuwait home?</a></li><li><a href="/how-to-choose-knx-integrator-kuwait/">How to choose a KNX integrator in Kuwait: 12 questions to ask before you sign</a></li><li><a href="/knx-villa-design-guide/">Designing KNX for a Kuwait villa: a room-by-room guide</a></li><li><a href="/knx-line-per-floor-topology/">Why a separate KNX line per floor matters: topology, bus load and reliability</a></li></ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to an engineer</h4>
+        <ul class="contact-list">
+          <li><a href="https://wa.me/96599240074" rel="noopener">WhatsApp +965 9924 0074</a></li>
+          <li><a href="tel:+96599240074">+965 9924 0074</a></li>
+          <li><a href="mailto:info@octonics.com">info@octonics.com</a></li>
+          <li>Sunday–Thursday, 9 AM–5 PM (Kuwait)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <p>© 2026 KNX Kuwait · Octonics Innovations, Kuwait City.</p>
+<p class="tm">KNX® is a registered trademark of KNX Association cvba, Brussels. knxkuwait.com is an independent guide site and is not operated by or affiliated with the KNX Association.</p>    </div>
+  </div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

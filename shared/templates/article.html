@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="art">
+  <header class="art-head">
+    <div class="hero-bg small" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="grid-lines"></i></div>
+    <div class="wrap narrow">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="{{ '/' if lang == 'en' else '/ar/' }}">{{ ui.nav_home }}</a>
+        {% if page.type in ['article','comparison'] %}<span>/</span><a href="{{ '/guides/' if lang == 'en' else '/ar/guides/' }}">{{ ui.nav_guides }}</a>{% endif %}
+        <span>/</span><span aria-current="page">{{ page.title }}</span>
+      </nav>
+      {% if page.type in ['article','comparison'] %}<p class="kicker reveal">{{ page.category }}</p>{% endif %}
+      <h1 class="reveal d1">{{ page.h1 or page.title }}</h1>
+      <p class="lead reveal d2">{{ page.description }}</p>
+      {% if page.type in ['article','comparison'] %}
+      <p class="art-meta reveal d3">
+        <span>{{ ui.by }} {{ ui.author_name }}</span><span>·</span>
+        <time datetime="{{ page.updated }}">{{ ui.updated }} {{ page.updated }}</time><span>·</span>
+        <span>{{ page.reading_min }} {{ ui.min_read }}</span>
+      </p>
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="wrap art-grid">
+    {% if page.toc and page.toc|length > 2 %}
+    <details class="toc" open>
+      <summary class="toc-title">{{ ui.on_this_page }}</summary>
+      <ol>{% for t in page.toc %}<li><a href="#{{ t.id }}">{{ t.name }}</a></li>{% endfor %}</ol>
+      <a class="btn btn-wa toc-cta" href="https://wa.me/{{ site.whatsapp }}?text={{ ui.wa_text|urlencode }}" rel="noopener" target="_blank">{{ ui.wa_label }}</a>
+    </details>
+    {% endif %}
+    <div class="prose">
+      {{ page.body|safe }}
+
+      {% if page.faq %}
+      <section class="faq-block">
+        <h2 id="faq">{{ ui.faq_inline_title }}</h2>
+        <div class="faq">
+          {% for f in page.faq %}<details><summary>{{ f.q }}</summary><div class="faq-a"><p>{{ f.a }}</p></div></details>{% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      {% if page.type in ['article','comparison'] and not page.no_cta %}
+      <aside class="cta-box reveal">
+        <p class="kicker">{{ ui.octo_kicker }}</p>
+        <h3>{{ page.cta_title or ui.cta_title }}</h3>
+        <p>{{ page.cta_text or ui.cta_text }}</p>
+        <div class="hero-cta">
+          <a class="btn btn-p" href="{{ page.cta_url or site.product_url }}" rel="noopener">{{ page.cta_button or ui.octo_button }}</a>
+          <a class="btn btn-wa" href="https://wa.me/{{ site.whatsapp }}?text={{ ui.wa_text|urlencode }}" rel="noopener" target="_blank">{{ ui.wa_label }}</a>
+        </div>
+      </aside>
+      <p class="author-box">{{ ui.author_box }}</p>
+      {% endif %}
+    </div>
+  </div>
+
+  {% if related %}
+  <section class="sec sec-soft">
+    <div class="wrap">
+      <div class="sec-head"><h2>{{ ui.related }}</h2></div>
+      <div class="cards">
+        {% for a in related %}
+        <a class="card reveal" href="{{ a.url }}"><span class="card-cat">{{ a.category }}</span><h3>{{ a.title }}</h3><p>{{ a.description }}</p><span class="card-meta">{{ a.reading_min }} {{ ui.min_read }}</span></a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+</article>
+{% endblock %}

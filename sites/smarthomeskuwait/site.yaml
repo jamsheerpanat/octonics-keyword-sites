@@ -1,0 +1,127 @@
+name: Smart Homes Kuwait
+domain: smarthomeskuwait.com
+whatsapp: "96599240074"
+product_url: https://octonics.com/automation/luxury-villa-automation-kuwait/
+trademark_note: true
+theme:
+  primary: "#1E40AF"
+  primary2: "#172E8A"
+  accent: "#F59E0B"
+  ink: "#0B1220"
+  bg: "#FFFFFF"
+  soft: "#EEF2FF"
+  font_head: Manrope
+  font_body: Inter
+ui:
+  en:
+    site_description: Practical guides to smart homes in Kuwait — what to automate, what it costs for apartments and villas, security, energy saving, networks, voice control and how to choose a smart home company.
+    skip: Skip to content
+    nav_home: Home
+    nav_guides: Guides
+    nav_faq: FAQ
+    nav_about: About
+    nav_contact: Contact
+    nav_privacy: Privacy
+    nav_extra:
+      - { label: Cost, url: /smart-home-cost-kuwait/ }
+      - { label: Villa vs apartment, url: /villa-vs-apartment-smart-home-kuwait/ }
+    wa_label: WhatsApp
+    wa_text: "Hi Octonics, I'm reading smarthomeskuwait.com and I'd like to ask about a smart home."
+    default_category: Guides
+    start_here_kicker: Start here
+    start_here_title: The guides most people read first
+    start_here_sub: Whether you live in a Salmiya apartment or are building a villa in Al Siddeeq, these answer the questions that come up first.
+    min_read: min read
+    read_guide: Read the guide
+    topics_kicker: Browse by topic
+    topics_title: Smart living in Kuwait, organised
+    faq_title: Quick answers
+    all_faq: See all questions
+    octo_kicker: Who is behind this site
+    octo_title: Published by Octonics Innovations, smart home and building automation engineers in Kuwait City
+    octo_text: These guides come from the team that designs and installs smart home systems for villas, apartments and buildings across Kuwait. We publish them openly so you can decide well — whichever company you finally choose.
+    octo_button: See Octonics villa automation
+    octo_fine: "Transparency note: this site is owned and operated by Octonics Innovations. Guides are editorial; where we mention our own services, we say so."
+    octo_points:
+      - KNX Certified Partner, ISO 9001:2015 certified company
+      - Villas, apartments, offices and hotels across Kuwait
+      - Lighting, AC, curtains, security, audio-video and networks in one design
+      - Office in Kuwait City, support Sunday–Thursday
+    footer_blurb: Practical, honest guides to living in a smart home in Kuwait.
+    disclosure_prefix: "Disclosure: this website is owned and operated by"
+    disclosure_suffix: ", a smart home and building automation company based in Kuwait City. Guides are editorial and mention our own services where relevant."
+    footer_guides: Popular guides
+    footer_site: Site
+    footer_contact: Talk to an engineer
+    hours: Sunday–Thursday, 9 AM–5 PM (Kuwait)
+    trademark_note: Apple Home, Google Home, Amazon Alexa, KNX®, Zigbee, Z-Wave, Matter and other names are trademarks of their respective owners, mentioned for identification only. smarthomeskuwait.com is not affiliated with them.
+    by: By
+    author_name: Octonics Innovations engineering team
+    updated: Updated
+    on_this_page: On this page
+    faq_inline_title: Frequently asked questions
+    related: Keep reading
+    cta_title: Thinking about a smart home in Kuwait?
+    cta_text: Octonics Innovations designs smart homes for villas and apartments — lighting, AC, curtains, security, audio-video and the network behind them — with honest advice on what is worth automating and what is not. Describe your home and we will tell you what is realistic, with no obligation.
+    author_box: Written by the engineering team at Octonics Innovations (KNX Certified Partner, ISO 9001:2015), Kuwait City. We update guides when products, standards or local prices change. Errors or questions? Write to info@octonics.com.
+    all: All
+    phone: Phone
+    address: Office
+    hours_label: Hours
+    contact_card_note: Questions about these guides, or about your own home — the same team answers both.
+  ar:
+    site_description: أدلة عملية عن البيوت الذكية في الكويت — شنو تأتمت، كم تكلف للشقق والفلل، الأمن، توفير الطاقة، الشبكات، التحكم الصوتي وشلون تختار شركة البيت الذكي.
+    skip: روح للمحتوى
+    nav_home: الرئيسية
+    nav_guides: الأدلة
+    nav_faq: أسئلة شائعة
+    nav_about: من نحن
+    nav_contact: تواصل
+    nav_privacy: الخصوصية
+    nav_extra:
+      - { label: التكلفة, url: /ar/smart-home-cost-kuwait/ }
+      - { label: فيلا أو شقة, url: /ar/villa-vs-apartment-smart-home-kuwait/ }
+    wa_label: واتساب
+    wa_text: "السلام عليكم، قاعد أقرأ في smarthomeskuwait.com وأبي أسأل عن البيت الذكي."
+    default_category: أدلة
+    start_here_kicker: ابدأ من هني
+    start_here_title: الأدلة اللي أغلب الناس يقرونها أول
+    start_here_sub: سواء ساكن في شقة بالسالمية أو تبني فيلا في الصديق، هذي الأدلة تجاوب على الأسئلة اللي تطلع أول.
+    min_read: دقايق قراءة
+    read_guide: اقرأ الدليل
+    topics_kicker: تصفح حسب الموضوع
+    topics_title: العيشة الذكية في الكويت، مرتبة
+    faq_title: إجابات سريعة
+    all_faq: شوف كل الأسئلة
+    octo_kicker: منو ورا هالموقع
+    octo_title: الموقع من إصدار أوكتونيكس إنوفيشنز، مهندسو البيوت الذكية وأتمتة المباني في مدينة الكويت
+    octo_text: هالأدلة من الفريق اللي يصمم ويركب أنظمة البيوت الذكية للفلل والشقق والمباني في الكويت. ننشرها بشكل مفتوح عشان تقرر صح — أي كانت الشركة اللي تختارها بالنهاية.
+    octo_button: شوف أتمتة الفلل من أوكتونيكس
+    octo_fine: "للشفافية: هالموقع مملوك ومُدار من أوكتونيكس إنوفيشنز. الأدلة تحريرية، وإذا ذكرنا خدماتنا نقولها بوضوح."
+    octo_points:
+      - شريك KNX معتمد، وشركة حاصلة على ISO 9001:2015
+      - فلل وشقق ومكاتب وفنادق في كل الكويت
+      - الإضاءة والتكييف والستاير والأمن والصوت والصورة والشبكة في تصميم واحد
+      - مكتب في مدينة الكويت، ودعم من الأحد للخميس
+    footer_blurb: أدلة عملية وصريحة عن العيشة في بيت ذكي بالكويت.
+    disclosure_prefix: "إفصاح: هالموقع مملوك ومُدار من"
+    disclosure_suffix: "، شركة بيوت ذكية وأتمتة مباني مقرّها مدينة الكويت. الأدلة تحريرية وتذكر خدماتنا إذا كان لها علاقة بالموضوع."
+    footer_guides: أدلة مهمة
+    footer_site: الموقع
+    footer_contact: كلّم مهندس
+    hours: الأحد–الخميس، 9 الصبح–5 العصر (الكويت)
+    trademark_note: Apple Home و Google Home و Amazon Alexa و KNX® و Zigbee و Z-Wave و Matter وغيرها علامات تجارية لأصحابها، تنذكر للتعريف بس. موقع smarthomeskuwait.com غير مرتبط فيها.
+    by: بقلم
+    author_name: فريق الهندسة في أوكتونيكس إنوفيشنز
+    updated: آخر تحديث
+    on_this_page: في هالصفحة
+    faq_inline_title: أسئلة شائعة
+    related: كمّل قراءة
+    cta_title: تفكر في بيت ذكي بالكويت؟
+    cta_text: أوكتونيكس إنوفيشنز تصمم البيوت الذكية للفلل والشقق — الإضاءة والتكييف والستاير والأمن والصوت والصورة والشبكة اللي وراها — مع نصيحة صريحة عن شنو يستاهل الأتمتة وشنو لا. اوصف بيتك ونقولك شنو الواقعي، بدون أي التزام.
+    author_box: كتبه فريق الهندسة في أوكتونيكس إنوفيشنز (شريك KNX معتمد، ISO 9001:2015)، مدينة الكويت. نحدّث الأدلة لما تتغير المنتجات أو المعايير أو الأسعار المحلية. عندك ملاحظة أو سؤال؟ راسلنا على info@octonics.com.
+    all: الكل
+    phone: الهاتف
+    address: المكتب
+    hours_label: الدوام
+    contact_card_note: أسئلتك عن الأدلة، أو عن بيتك — نفس الفريق يجاوب على الاثنين.
